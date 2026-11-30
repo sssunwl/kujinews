@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:41:09.325908+09:00",
+  "generated_at": "2026-11-30T14:12:32.452856+09:00",
   "pokemon": [
     {
       "id": "pkm_https_www_pokemon_card_com_ex_m7_2b7b0b",
@@ -750,16 +750,16 @@
       "stores": ""
     },
     {
-      "id": "dbfw_01_477",
+      "id": "dbfw_01_478",
       "game": "dbfw",
       "category": "",
-      "title": "ブースターパック REACH THE GOD [FB12]",
+      "title": "スタートデッキ 地球育ちのサイヤ人[FS13]",
       "date": "2026-12-12",
       "date_raw": "2026.12.12",
       "month_key": "2026-12",
-      "price": "￥240(税込)",
-      "image_url": "images/tcg/dbfw_01_477.png",
-      "url": "https://www.dbs-cardgame.com/fw/jp/products/01_477.html",
+      "price": "￥1,650(税込)",
+      "image_url": "images/tcg/dbfw_01_478.png",
+      "url": "https://www.dbs-cardgame.com/fw/jp/products/01_478.html",
       "buy_url": "",
       "stores": ""
     },
@@ -778,16 +778,30 @@
       "stores": ""
     },
     {
-      "id": "dbfw_01_478",
+      "id": "dbfw_01_477",
       "game": "dbfw",
       "category": "",
-      "title": "スタートデッキ 地球育ちのサイヤ人[FS13]",
+      "title": "ブースターパック REACH THE GOD [FB12]",
       "date": "2026-12-12",
       "date_raw": "2026.12.12",
       "month_key": "2026-12",
-      "price": "￥1,650(税込)",
-      "image_url": "images/tcg/dbfw_01_478.png",
-      "url": "https://www.dbs-cardgame.com/fw/jp/products/01_478.html",
+      "price": "￥240(税込)",
+      "image_url": "images/tcg/dbfw_01_477.png",
+      "url": "https://www.dbs-cardgame.com/fw/jp/products/01_477.html",
+      "buy_url": "",
+      "stores": ""
+    },
+    {
+      "id": "dbfw_01_544",
+      "game": "dbfw",
+      "category": "",
+      "title": "STORY BOOSTER 02 [ST02]",
+      "date": "2027-01-16",
+      "date_raw": "2027.01.16",
+      "month_key": "2027-01",
+      "price": "￥330(税込)",
+      "image_url": "images/tcg/dbfw_01_544.png",
+      "url": "https://www.dbs-cardgame.com/fw/jp/products/01_544.html",
       "buy_url": "",
       "stores": ""
     }
