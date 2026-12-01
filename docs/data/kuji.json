@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:12:24.731047+09:00",
+  "generated_at": "2026-12-01T22:07:08.216257+09:00",
   "months": [
     {
       "key": "2011-02",
@@ -6694,54 +6694,6 @@
           "image_url": "https://kujibikido.com/lp/mahoako-anime_7/img/og.png"
         },
         {
-          "id": "iriya",
-          "title": "電撃文庫『イリヤの空、UFOの夏』原作25周年記念オンラインくじ",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/iriya/",
-          "month_key": "2026-12",
-          "ip_tags": [],
-          "date": "2026-12-15",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/iriya/",
-          "image_url": "https://kujibikido.com/lp/iriya/img/og.png?d=20261030"
-        },
-        {
-          "id": "kamisama_2",
-          "title": "「神様はじめました◎」オンラインくじ 読書ver.",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/kamisama_2/",
-          "month_key": "2026-12",
-          "ip_tags": [],
-          "date": "2026-12-15",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/kamisama_2/",
-          "image_url": "https://kujibikido.com/lp/kamisama_2/img/og.png"
-        },
-        {
-          "id": "link-click_4",
-          "title": "【再販】時光代理人 -LINK CLICK-Ⅱ オンラインくじ",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/link-click_4/",
-          "month_key": "2026-12",
-          "ip_tags": [],
-          "date": "2026-12-15",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/link-click_4/",
-          "image_url": "https://kujibikido.com/lp/link-click_4/img/og.png"
-        },
-        {
-          "id": "odekakekozame_tenshi",
-          "title": "アニメ「おでかけ子ザメ」オンラインくじ てんしとこあくま",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/odekakekozame_tenshi/",
-          "month_key": "2026-12",
-          "ip_tags": [],
-          "date": "2026-12-15",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/odekakekozame_tenshi/",
-          "image_url": "https://kujibikido.com/lp/odekakekozame_tenshi/img/og.png"
-        },
-        {
           "id": "black-bullet",
           "title": "電撃文庫『ブラック・ブレット 新世界秩序』再始動記念 オンラインくじ",
           "brand": "くじ引き堂",
@@ -6877,6 +6829,30 @@
           "end_date": null
         },
         {
+          "id": "chiramune",
+          "title": "TVアニメ『千歳くんはラムネ瓶のなか』オンラインくじ",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/chiramune/",
+          "month_key": "2026-12",
+          "ip_tags": [],
+          "date": "2026-12-22",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/chiramune/",
+          "image_url": "https://kujibikido.com/lp/chiramune/img/og.png"
+        },
+        {
+          "id": "tanmoshi-km",
+          "title": "【KADOMIX】『探偵はもう、死んでいる。』オンラインくじ",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/tanmoshi-km/",
+          "month_key": "2026-12",
+          "ip_tags": [],
+          "date": "2026-12-22",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/tanmoshi-km/",
+          "image_url": "https://kujibikido.com/lp/tanmoshi-km/img/og.png"
+        },
+        {
           "id": "shugochara_3",
           "title": "TVアニメ『しゅごキャラ！』オンラインくじ",
           "brand": "くじ引き堂",
@@ -6942,6 +6918,30 @@
       "key": "2027-01",
       "label": "2027年1月",
       "items": [
+        {
+          "id": "ao-buta2026mai",
+          "title": "青春ブタ野郎はディアフレンドの夢を見ない 桜島麻衣Happy Birthdayくじ 2026",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/ao-buta2026mai/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": "2027-01-05",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/ao-buta2026mai/",
+          "image_url": "https://kujibikido.com/lp/ao-buta2026mai/img/og.png"
+        },
+        {
+          "id": "kimishinu_mimibd",
+          "title": "きみが死ぬまで恋をしたい ミミBirthdayくじ",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/kimishinu_mimibd/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": "2027-01-12",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/kimishinu_mimibd/",
+          "image_url": "https://kujibikido.com/lp/kimishinu_mimibd/img/og.png"
+        },
         {
           "id": "capkuji_memoryofkenji_s",
           "title": "逆転裁判 メモリーオブ検事 くじ【再販】",
