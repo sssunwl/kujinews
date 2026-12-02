@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:07:08.216257+09:00",
+  "generated_at": "2026-12-03T04:14:39.718493+09:00",
   "months": [
     {
       "key": "2011-02",
@@ -6682,18 +6682,6 @@
           "end_date": null
         },
         {
-          "id": "mahoako-anime_7",
-          "title": "「魔法少女にあこがれて」マジアベーゼ＆柊うてな HappyBirthdayオンラインくじ with レオパルト＆キウィ♡",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/mahoako-anime_7/",
-          "month_key": "2026-12",
-          "ip_tags": [],
-          "date": "2026-12-11",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/mahoako-anime_7/",
-          "image_url": "https://kujibikido.com/lp/mahoako-anime_7/img/og.png"
-        },
-        {
           "id": "black-bullet",
           "title": "電撃文庫『ブラック・ブレット 新世界秩序』再始動記念 オンラインくじ",
           "brand": "くじ引き堂",
@@ -6704,18 +6692,6 @@
           "price": null,
           "official_url": "https://kujibikido.com/lp/black-bullet/",
           "image_url": "https://kujibikido.com/lp/black-bullet/img/og.png"
-        },
-        {
-          "id": "psyren_01",
-          "title": "『PSYREN -サイレン-』オンラインくじ",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/psyren_01/",
-          "month_key": "2026-12",
-          "ip_tags": [],
-          "date": "2026-12-16",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/psyren_01/",
-          "image_url": "https://kujibikido.com/lp/psyren_01/img/og.png"
         },
         {
           "id": "striketheblood-wedding2",
@@ -6752,18 +6728,6 @@
           "price": null,
           "official_url": "https://kujibikido.com/lp/falcom_45th/",
           "image_url": "https://kujibikido.com/lp/falcom_45th/img/og.png"
-        },
-        {
-          "id": "milkysubway",
-          "title": "『銀河特急 ミルキー☆サブウェイ』オンラインくじ",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/milkysubway/",
-          "month_key": "2026-12",
-          "ip_tags": [],
-          "date": "2026-12-17",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/milkysubway/",
-          "image_url": "https://kujibikido.com/lp/milkysubway/img/og.png"
         },
         {
           "id": "nagiasu_2026",
@@ -6911,6 +6875,18 @@
           "price": null,
           "official_url": "https://kujibikido.com/lp/lovelive_aqours_marinestyle/",
           "image_url": "https://kujibikido.com/lp/lovelive_aqours_marinestyle/img/og.png"
+        },
+        {
+          "id": "zommasu",
+          "title": "#ゾンビさがしてます ＜原作＞オンラインくじ",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/zommasu/",
+          "month_key": "2026-12",
+          "ip_tags": [],
+          "date": "2026-12-24",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/zommasu/",
+          "image_url": "https://kujibikido.com/lp/zommasu/img/og.png"
         }
       ]
     },
@@ -6929,6 +6905,30 @@
           "price": null,
           "official_url": "https://kujibikido.com/lp/ao-buta2026mai/",
           "image_url": "https://kujibikido.com/lp/ao-buta2026mai/img/og.png"
+        },
+        {
+          "id": "geass_king",
+          "title": "コードギアス 反逆のルルーシュ オンラインくじ side KING",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/geass_king/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": "2027-01-05",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/geass_king/",
+          "image_url": "https://kujibikido.com/lp/geass_king/img/og.png"
+        },
+        {
+          "id": "geass_queen",
+          "title": "コードギアス 反逆のルルーシュ オンラインくじ side QUEEN",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/geass_queen/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": "2027-01-05",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/geass_queen/",
+          "image_url": "https://kujibikido.com/lp/geass_queen/img/og.png"
         },
         {
           "id": "kimishinu_mimibd",
