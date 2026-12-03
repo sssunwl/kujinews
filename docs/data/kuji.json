@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:14:39.718493+09:00",
+  "generated_at": "2026-12-04T07:53:20.520857+09:00",
   "months": [
     {
       "key": "2011-02",
@@ -6682,52 +6682,17 @@
           "end_date": null
         },
         {
-          "id": "black-bullet",
-          "title": "電撃文庫『ブラック・ブレット 新世界秩序』再始動記念 オンラインくじ",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/black-bullet/",
+          "id": "mjolnir2026",
+          "title": "Happyくじ『ムジョルニアみくじ』2026",
+          "brand": "Happyくじ",
+          "url": "https://www.h-kuji.com/goods/mjolnir2026/",
           "month_key": "2026-12",
           "ip_tags": [],
-          "date": "2026-12-16",
+          "date": "2026-12-11",
           "price": null,
-          "official_url": "https://kujibikido.com/lp/black-bullet/",
-          "image_url": "https://kujibikido.com/lp/black-bullet/img/og.png"
-        },
-        {
-          "id": "striketheblood-wedding2",
-          "title": "【再販】『ストライク・ザ・ブラッド』 今夜は甘々ウェディング オンラインくじ",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/striketheblood-wedding2/",
-          "month_key": "2026-12",
-          "ip_tags": [],
-          "date": "2026-12-16",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/striketheblood-wedding2/",
-          "image_url": "https://kujibikido.com/lp/striketheblood-wedding2/img/og.png"
-        },
-        {
-          "id": "aonohako_3",
-          "title": "アオのハコ オンラインくじ Vol.3",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/aonohako_3/",
-          "month_key": "2026-12",
-          "ip_tags": [],
-          "date": "2026-12-17",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/aonohako_3/",
-          "image_url": "https://kujibikido.com/lp/aonohako_3/img/og.png"
-        },
-        {
-          "id": "falcom_45th",
-          "title": "日本ファルコム45周年記念 ファルコム電撃ストア オンラインくじ",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/falcom_45th/",
-          "month_key": "2026-12",
-          "ip_tags": [],
-          "date": "2026-12-17",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/falcom_45th/",
-          "image_url": "https://kujibikido.com/lp/falcom_45th/img/og.png"
+          "official_url": "https://www.h-kuji.com/goods/mjolnir2026/",
+          "image_url": "https://www.h-kuji.com/wp-content/uploads/2026/11/mjolnir2026_main.jpg",
+          "end_date": null
         },
         {
           "id": "nagiasu_2026",
@@ -6817,40 +6782,16 @@
           "image_url": "https://kujibikido.com/lp/tanmoshi-km/img/og.png"
         },
         {
-          "id": "shugochara_3",
-          "title": "TVアニメ『しゅごキャラ！』オンラインくじ",
+          "id": "fate-go_2",
+          "title": "【再販】「Fate/Grand Order 藤丸立香はわからない」オンラインくじ",
           "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/shugochara_3/",
+          "url": "https://kujibikido.com/lp/fate-go_2/",
           "month_key": "2026-12",
           "ip_tags": [],
-          "date": "2026-12-23",
+          "date": "2026-12-24",
           "price": null,
-          "official_url": "https://kujibikido.com/lp/shugochara_3/",
-          "image_url": "https://kujibikido.com/lp/shugochara_3/img/og.png"
-        },
-        {
-          "id": "yuyuyu_butai_1",
-          "title": "舞台『結城友奈は勇者である』オンラインくじ",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/yuyuyu_butai_1/",
-          "month_key": "2026-12",
-          "ip_tags": [],
-          "date": "2026-12-23",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/yuyuyu_butai_1/",
-          "image_url": "https://kujibikido.com/lp/yuyuyu_butai_1/img/og.png"
-        },
-        {
-          "id": "yuyuyu_butai_2",
-          "title": "舞台『結城友奈は勇者である-絆-』オンラインくじ",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/yuyuyu_butai_2/",
-          "month_key": "2026-12",
-          "ip_tags": [],
-          "date": "2026-12-23",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/yuyuyu_butai_2/",
-          "image_url": "https://kujibikido.com/lp/yuyuyu_butai_2/img/og.png"
+          "official_url": "https://kujibikido.com/lp/fate-go_2/",
+          "image_url": "https://kujibikido.com/lp/fate-go_2/img/og.png"
         },
         {
           "id": "growupshow",
@@ -6865,6 +6806,18 @@
           "image_url": "https://kujibikido.com/lp/growupshow/img/og.png"
         },
         {
+          "id": "hikarugashinda_3",
+          "title": "【再々販】「光が死んだ夏」オンラインくじ",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/hikarugashinda_3/",
+          "month_key": "2026-12",
+          "ip_tags": [],
+          "date": "2026-12-24",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/hikarugashinda_3/",
+          "image_url": "https://kujibikido.com/lp/hikarugashinda_3/img/og.png"
+        },
+        {
           "id": "lovelive_aqours_marinestyle",
           "title": "『ラブライブ！サンシャイン!!』オンラインくじ Ver.LoveLive!Days ～Marine Style～",
           "brand": "くじ引き堂",
@@ -6877,6 +6830,42 @@
           "image_url": "https://kujibikido.com/lp/lovelive_aqours_marinestyle/img/og.png"
         },
         {
+          "id": "mobpsycho_2",
+          "title": "【再販】TVアニメ『モブサイコ100 Ⅲ』オンラインくじ",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/mobpsycho_2/",
+          "month_key": "2026-12",
+          "ip_tags": [],
+          "date": "2026-12-24",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/mobpsycho_2/",
+          "image_url": "https://kujibikido.com/lp/mobpsycho_2/img/og.png"
+        },
+        {
+          "id": "servamp_4",
+          "title": "【再販】「SERVAMP‐サーヴァンプ‐」完結記念オンラインくじ",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/servamp_4/",
+          "month_key": "2026-12",
+          "ip_tags": [],
+          "date": "2026-12-24",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/servamp_4/",
+          "image_url": "https://kujibikido.com/lp/servamp_4/img/og.png"
+        },
+        {
+          "id": "slayers_2",
+          "title": "【KADOMIX】『スレイヤーズ』オンラインくじ",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/slayers_2/",
+          "month_key": "2026-12",
+          "ip_tags": [],
+          "date": "2026-12-24",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/slayers_2/",
+          "image_url": "https://kujibikido.com/lp/slayers_2/img/og.png"
+        },
+        {
           "id": "zommasu",
           "title": "#ゾンビさがしてます ＜原作＞オンラインくじ",
           "brand": "くじ引き堂",
@@ -6887,6 +6876,19 @@
           "price": null,
           "official_url": "https://kujibikido.com/lp/zommasu/",
           "image_url": "https://kujibikido.com/lp/zommasu/img/og.png"
+        },
+        {
+          "id": "haikyu2026",
+          "title": "Happyくじ「ハイキュー!!」2026",
+          "brand": "Happyくじ",
+          "url": "https://www.h-kuji.com/goods/haikyu2026/",
+          "month_key": "2026-12",
+          "ip_tags": [],
+          "date": "2026-12-26",
+          "price": null,
+          "official_url": "https://www.h-kuji.com/goods/haikyu2026/",
+          "image_url": "https://www.h-kuji.com/wp-content/uploads/2026/12/HQ2026_Bnr_N-01.jpg",
+          "end_date": null
         }
       ]
     },
@@ -6929,6 +6931,32 @@
           "price": null,
           "official_url": "https://kujibikido.com/lp/geass_queen/",
           "image_url": "https://kujibikido.com/lp/geass_queen/img/og.png"
+        },
+        {
+          "id": "pichipichipitch_3",
+          "title": "TVアニメ『マーメイドメロディー ぴちぴちピッチ』オンラインくじ カントリー風ワンピース ver.",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/pichipichipitch_3/",
+          "month_key": "2027-01",
+          "ip_tags": [
+            "ワンピース"
+          ],
+          "date": "2027-01-05",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/pichipichipitch_3/",
+          "image_url": "https://kujibikido.com/lp/pichipichipitch_3/img/og.png"
+        },
+        {
+          "id": "tokyoghoul_4",
+          "title": "TVアニメ『東京喰種トーキョーグール』オンラインくじ vol.2",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/tokyoghoul_4/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": "2027-01-07",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/tokyoghoul_4/",
+          "image_url": "https://kujibikido.com/lp/tokyoghoul_4/img/og.png"
         },
         {
           "id": "kimishinu_mimibd",
