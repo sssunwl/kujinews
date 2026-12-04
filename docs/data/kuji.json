@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:53:20.520857+09:00",
+  "generated_at": "2026-12-04T21:06:27.989136+09:00",
   "months": [
     {
       "key": "2011-02",
@@ -6695,18 +6695,6 @@
           "end_date": null
         },
         {
-          "id": "nagiasu_2026",
-          "title": "『凪のあすから』オンラインくじ2026",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/nagiasu_2026/",
-          "month_key": "2026-12",
-          "ip_tags": [],
-          "date": "2026-12-17",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/nagiasu_2026/",
-          "image_url": "https://kujibikido.com/lp/nagiasu_2026/img/og.png"
-        },
-        {
           "id": "nekotoshimobe",
           "title": "ねことしもべ オンラインくじ",
           "brand": "くじ引き堂",
@@ -6959,6 +6947,18 @@
           "image_url": "https://kujibikido.com/lp/tokyoghoul_4/img/og.png"
         },
         {
+          "id": "fuukoi",
+          "title": "「夫婦以上、恋人未満。」オンラインくじ",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/fuukoi/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": "2027-01-08",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/fuukoi/",
+          "image_url": "https://kujibikido.com/lp/fuukoi/img/og.png"
+        },
+        {
           "id": "kimishinu_mimibd",
           "title": "きみが死ぬまで恋をしたい ミミBirthdayくじ",
           "brand": "くじ引き堂",
@@ -6969,6 +6969,19 @@
           "price": null,
           "official_url": "https://kujibikido.com/lp/kimishinu_mimibd/",
           "image_url": "https://kujibikido.com/lp/kimishinu_mimibd/img/og.png"
+        },
+        {
+          "id": "capkuji_MHWilds_resale",
+          "title": "モンスターハンターワイルズ くじ 【再販】",
+          "brand": "カプくじ",
+          "url": "https://capcom-capkujionline.com/lp/MHWilds_resale/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": null,
+          "price": null,
+          "official_url": "https://capcom-capkujionline.com/lp/MHWilds_resale/",
+          "image_url": "https://capcom-capkujionline.com/lp/MHWilds_resale/img/og.png",
+          "end_date": "2027-01-22"
         },
         {
           "id": "capkuji_memoryofkenji_s",
