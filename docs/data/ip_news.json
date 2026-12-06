@@ -1,13 +1,18 @@
 {
   "ワンピース": [
     {
+      "title": "アニメ『CHOPPER’s』シーズン2放送決定！",
+      "title_zh": "動畫《CHOPPER’s》第二季即將播出！",
+      "url": "https://one-piece.com/news/83711/index.html"
+    },
+    {
       "title": "『ONE PIECE』JC116巻カバーイラストの商品が12月4日(金)発売",
       "title_zh": "《ONE PIECE》JC第116卷封面插畫商品將於12月4日星期五發售。",
       "url": "https://one-piece.com/news/83699/index.html"
     },
     {
       "title": "原作イラストの『ONE PIECE』コミックカレンダー2027年度版が登場",
-      "title_zh": "《海賊王》漫畫月曆2027年版附原創插畫現已發售",
+      "title_zh": "《ONE PIECE》漫畫月曆2027年版附原創插畫現已發售",
       "url": "https://one-piece.com/news/83698/index.html"
     },
     {
@@ -17,7 +22,7 @@
     },
     {
       "title": "麦わらストアに2026年卓上カレンダーイラストを使用した「Calendar Illustration Series」が新登場",
-      "title_zh": "使用2026年台歷插畫的「日曆插畫系列」現已在麥原店發售",
+      "title_zh": "使用2026年台歷插圖的「日曆插圖系列」現已在麥原店發售",
       "url": "https://one-piece.com/news/83697/index.html"
     },
     {
@@ -42,7 +47,7 @@
     },
     {
       "title": "『THE ONE PIECE』2027年2月4日(木)よりNetflixにて世界配信決定",
-      "title_zh": "《海賊王》將於 2027 年 2 月 4 日（星期四）起在 Netflix 全球發行",
+      "title_zh": "《海賊王》將於 2027 年 2 月 4 日星期四起在 Netflix 上全球發行",
       "url": "https://one-piece.com/news/83709/index.html"
     },
     {
@@ -57,26 +62,26 @@
     },
     {
       "title": "『ONE PIECE NEWS #4』が12月2日(水)20:00よりYouTubeで配信",
-      "title_zh": "",
+      "title_zh": "《ONE PIECE NEWS #4》將於 12 月 2 日星期三 20:00 起在 YouTube 上發布。",
       "url": "https://one-piece.com/news/83719/index.html"
     },
     {
       "title": "飛鳥Ⅱコラボクルーズにきただにひろし乗船決定",
-      "title_zh": "北谷宏將登上飛鳥二號合作郵輪",
+      "title_zh": "北谷宏將登上明日香二號合作郵輪",
       "url": "https://one-piece.com/news/83644/index.html"
     },
     {
       "title": "アクリルキーホルダー付きの「ONE PIECE新幹線弁当」が12月1日(火)より新登場",
       "title_zh": "附壓克力鑰匙圈的「ONE PIECE 新幹線便當」將於 12 月 1 日（週二）起發售",
       "url": "https://one-piece.com/news/83661/index.html"
-    },
-    {
-      "title": "ONE PIECE BASE SHOPの2027年2月12日(金)～3月11日(木)の入店予約申込開始",
-      "title_zh": "ONE PIECE BASE SHOP於2027年2月12日（星期五）至2027年3月11日（星期四）開始接受預訂",
-      "url": "https://one-piece.com/news/83662/index.html"
     }
   ],
   "ドラゴンボール": [
+    {
+      "title": "[鳥山明ほぼ全仕事] 1日おきに更新24時間限定公開！　2026/12/06COLUMNS2026.12.06",
+      "title_zh": "【鳥山明幾乎全部作品】隔日更新，24小時開放！　2026/12/06欄2026.12.06",
+      "url": "https://dragon-ball-official.com/news/01_4595.html"
+    },
     {
       "title": "【フュージョンワールド情報】最強ジャンプ2月号ふろく＆応募者全員大サービスのカードを公開！CARD2026.12.04",
       "title_zh": "[融合世界情報]最強跳躍2月號福祿＆面向所有申請者的卡片即將發售！卡2026.12.04",
@@ -94,7 +99,7 @@
     },
     {
       "title": "最強ジャンプ1月号大好評発売中!! 「ドラゴンボール」のマンガや最新情報が満載!!BOOKS2026.12.04",
-      "title_zh": "最强跳跃一月号现已发售！ ！充满《龙珠》漫画和最新资讯！ ！書籍2026.12.04",
+      "title_zh": "最强跳跃1月号现已发售！ ！充满《龙珠》漫画和最新情报！ ！書籍2026.12.04",
       "url": "https://dragon-ball-official.com/news/01_4591.html"
     },
     {
@@ -109,7 +114,7 @@
     },
     {
       "title": "【11月30日（月）】「Weekly Dragonball News」配信！COLUMNS2026.11.30",
-      "title_zh": "【11月30日星期一】《七龍珠週刊》發售！專欄2026.11.30",
+      "title_zh": "【11月30日星期一】《七龍珠新聞週刊》發售！專欄2026.11.30",
       "url": "https://dragon-ball-official.com/news/01_4599.html"
     },
     {
@@ -131,11 +136,6 @@
       "title": "『ドラゴンボール』連載開始記念日特別企画！ 『ドラゴンボールが叶えた願い』後編COLUMNS2026.11.27",
       "title_zh": "《七龍珠》連載週年特別企劃！ 《七龍珠實現的願望》第二部專欄2026.11.27",
       "url": "https://dragon-ball-official.com/news/01_4593.html"
-    },
-    {
-      "title": "ドラゴンボール 超戦士シールウエハース 10TH ANNIVERSARY FIGUREが登場！FIGURE2026.11.27",
-      "title_zh": "七龍珠超戰士封印晶圓 10 週年紀念手辦現已上市！圖2026.11.27",
-      "url": "https://dragon-ball-official.com/news/01_4552.html"
     }
   ],
   "REBORN!": [
@@ -146,7 +146,7 @@
     },
     {
       "title": "20th ANNIVERSARY 企画第10弾！「ジャンプフェスタ2027」『家庭教師ヒットマンREBORN!』ジャンプスタジオステージ詳細発表！",
-      "title_zh": "20周年纪念项目10周年！ 「Jump Festa 2027」「家庭教師殺手 REBORN！」Jump Studio舞台詳情公佈！",
+      "title_zh": "20週年紀念項目10週年！ 《Jump Festa 2027》《家庭教師殺手 REBORN!》 Jump Studio舞台詳情公佈！",
       "url": "https://khreborn-anime.jp/news/326/"
     },
     {
@@ -171,7 +171,7 @@
     },
     {
       "title": "20th ANNIVERSARY 企画第7弾！「REBORN! MUSIC MONTH」！",
-      "title_zh": "20週年紀念項目第7期！ 「重生！音樂月」！",
+      "title_zh": "",
       "url": "https://khreborn-anime.jp/news/361/"
     },
     {
@@ -192,34 +192,9 @@
   ],
   "ちいかわ": [
     {
-      "title": "『ちいかわ』NHK紅白歌合戦に初出場 ハチワレやうさぎたちと映画の楽曲を披露 - KAI-YOU",
-      "title_zh": "「Chiikawa」首次出現在 NHK 紅白歌合戰中，並與八割和阿兔一起演唱電影中的歌曲 - KAI-YOU",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE41MXV2TVpLdnJXdGEzSkFTS2xDeXlFTjFFR25iN0FkZGVNR0tvSHVzTWJwd2N4cEc0MVV5cUtPZ1BjS1g5d1F1ZQ?oc=5"
-    },
-    {
-      "title": "本日発売【セブン】『ちいかわコラボ』に人気殺到。作中再現グルメや限定グッズなど多数展開 - 朝日新聞",
-      "title_zh": "今天發布的【七】「Chiikawa Collaboration」人氣爆棚。再現故事中的各種美食和限定商品將上架 - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HSmhpa3FuWGVFMUU2cUF4dDUwTFhNdVdNXzZTOHBncjRsbjRCUHJ5R0NZdnNWOFVDWlIyQVZIUVFyc0tLWGh3ZDZ3aHEzN0FGZUFTTHRmdw?oc=5"
-    },
-    {
-      "title": "セブン-イレブンから新登場!!『ちいかわコラボ』リニューアルして今年も登場「話題のレジ横商品」を実食（いぬきち） - エキスパート - Yahoo!ニュース",
-      "title_zh": "New from 7-Eleven!! “Chiikawa Collaboration”已續訂，今年將再次推出。試試“最熱門的收銀副產品”（Inu-Kichi） - 專家 - 雅虎！訊息",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd2gzVjZkUk03OFpMY2NYcXBFX0FEVEJxR09VM3hqUEtqcHpQX2hQcnpBM2ItVWlCenNzSVJ6SnROSkNxYUs5N3R6ZURoWXpscGtLZXAzWW9Dd040M1ljQ29za0thZXNXWXRLZWtYUHRoV3VTSXJVMTJLZ2NpNkx2dlVsT1UyS1Vp?oc=5"
-    },
-    {
-      "title": "セブン×ちいかわ「オリジナルA5ノート」がもらえるのはいよいよ5日から！ 栄養ドリンク・パウチゼリー3個購入で対象 - グルメ Watch",
-      "title_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qLUJLbEs2SFl0VTVrMlBMOFJjaW1TUGtXVjNGYnlIT0lWNDJlQ1pEMnlEWTJISG5NbmVOc0JYWXUtNjNNbUxNV05WUU5sRFFlLXNidFVwVzJ6NWpVU2dGdk1ZeHRiWjZuM3c?oc=5"
-    },
-    {
-      "title": "「ちいかわ」くりまんじゅう、人気エピソードの“あの姿”がついに商品化 ネット歓喜「ぬい化待ってました」「絶対お迎えする」 - 産経ニュース",
-      "title_zh": "人氣影集「千井川」栗子饅頭「那個身影」終於商品化了。網路上欣喜： “我一直在等它被縫成一件衣服。” “我一定會歡迎的。” - 產經新聞",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41a2t6TUF5eFpESDFPQzE0NllFQ3cxOHRXbFdPUTVRekUzTVM3N2JVWkwxampHMU9IcEc0ZXhHcml0UGNBLTNGbm55dGM2eWVBcmxRalBFM3lJcnNjaFd6M1BxVjhtU2pCU2hWd3lNYWlFeDhIYUE?oc=5"
-    },
-    {
       "title": "「ちいかわ」くりまんじゅう、人気エピソードの“あの姿”がついに商品化 ネット歓喜「ぬい化待ってました」「絶対お迎えする」 - オリコンニュース",
       "title_zh": "人氣影集「千井川」栗子饅頭「那個身影」終於商品化了。網路上欣喜： “我一直在等它被縫成一件衣服。” “我一定會歡迎你的。” - Oricon 新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0yZlJpTnB2dmdqbVU2Y2FuMHIxVXFZRTJFb2lINFNGbEhIeHBBcHVjUXhDZWR2dmh2RXlLNWc4U2xaLW5lMjRFRS00blhYMU0?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xUC16LVM3VFRrSTJCUXJrQlJ6N3VmLXdGU3o5N2VIQlJURHNvUUlCYVdYRHZhVTVkQmFLUEpDdWhDdkhiTVZnUnVUd2c0cEFsdmZLSTJ3?oc=5"
     },
     {
       "title": "【ちいかわ】12月18日発売“新グッズ”にSNSざわつく「大仏に神様…何を信仰すればいいの？」「単品発売もぜひ！」（LASISA） - Yahoo!ニュース",
@@ -227,44 +202,69 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kQUlHWmZ4bm1ncGVpd1NwX04xcnpNNEpXTjNZeER4bXlEZzFZQmpJVFRwbFZ1SVlfVUt1OXF6aXpxQVAxbDAzeGpBUHM4MGdvX2RhUlpzTmd4MW9MczBTNzMwM3pPTl9HREJNN1oyYUROZVBhaUpQbzVOV2Y4ZVE?oc=5"
     },
     {
-      "title": "ちいかわ 2023年放送 第112話 当選／すきやきの歌｜アニメ／ヒーロー｜見逃し無料配信はTVer！人気の動画見放題 - TVer",
-      "title_zh": "千川2023年廣播第112集獲勝/壽喜燒歌曲|動漫/英雄 |在 TVer 上免費觀看錯過的劇集！無限觀看熱門影片 - TVer",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1remMxS1FZZDFOZHdDS0tBNTBCa1RxQldwWUxNeUp5VUJOTkgwdDJSTzNhVjBuLWtiX0NTajVBSVBOVVJBNjdwMVFDYw?oc=5"
+      "title": "「ちいかわ」シークレットをめくると…！？「カードダス」パジャマパーティーズなど全30種、金色箔押し・ホログラム仕様も 1枚目の写真・画像 - インサイド",
+      "title_zh": "「Chiikawa」當你揭開秘密時…！ ？ 「Carddas」 30 種，包括睡衣派對、金箔燙印和全像規格 第 1 張照片/圖像 - 內部",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ybGNlXy03OXlIZWl4R2x3RDBkdGpqSTdTTDhrdFdZYUlmVHIyNlhUQWtnWDhJTFBQTFhSUmZOUUpXNkpjOXFqYURJQXBzT2JuUHpfQk1SMVcxZjJoV0xNMW9XUnBHdWRVNkl0Y0lqWmZtM2Z6VkdFT0NR?oc=5"
     },
     {
-      "title": "『ちいかわ』更新（12/4）。ハチワレに変化の兆し？ 結末を2人に報告 - 電撃オンライン",
-      "title_zh": "「Chiikawa」更新（12/4）。 Hachiware有什麼改變的跡象嗎？向兩人報告結果 - 電擊在線",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83cDZRVWlVTTJGME9WZ2UtS3hnUkVFYW1SQUhPWkxpV3BaMU9RUVZkMTZKNnotemphMXUzWUVYeks2ZXR3WWg0ZDgxRTdhY2xKN0ViZkxoNGdWZw?oc=5"
+      "title": "ちいかわ『紅白』出場発表で「NHKにプライドはないのか」視聴者の疑問…相次ぐキャラ企画で減り続ける「歌唱時間」 - Yahoo!ニュース",
+      "title_zh": "千川參演《紅白》的消息引起了觀眾的好奇，“NHK沒有驕傲嗎？”…由於連續的角色項目，“歌唱時間”持續減少 - 雅虎！訊息",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HcldsbDkzVGFuaHFFOHExTFNWeUlKaTJvOU1XNU41MTAyZW5nYk1zNmpkTTRFYlZtWDBVSWxfOGlTek5GSmF5N2N6akpxUnNya3d5WG5MOWNSLVBxcjlEYUNpN3VvcDBaUmxxODJzaml3SjEzNzNQQ240T2tycWs?oc=5"
     },
     {
-      "title": "ちいかわ、『TikTokトレンド大賞2026』でエンタメ部門賞 授賞式にちいかわ＆ハチワレ＆うさぎ登場でTikTokerたちが大興奮 - 毎日新聞",
-      "title_zh": "千川榮獲「2026 年 TikTok 趨勢獎」娛樂類獎項 千川、八割和阿兔出現在頒獎典禮上，TikTokers 興奮不已 - Mainichi Shimbun",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZQmw1em1fYTNZdDNDNk42em1lenZobURoUWxJMEVlNEw2aG95MDdpdzRxYXhJWVZwdjRwWHh3bGZVUlVmZDByNENoc01sVnBzZFBEbEJSRDR1ZDVPNlZoQ0JfUVdENnNF?oc=5"
+      "title": "週刊ちいかわ恋占い 2026年12月6日（日）～12月12日（土） - au Webポータル",
+      "title_zh": "每週千川戀愛算命 2026年12月6日星期日～2026年12月12日星期六 - au Web Portal",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DV0lwdXV1VTRaZFZpdENjNEpwUHJvSlhwcEd0VXI3Q3FsMHM3eEltQ0Y1YWNZQWRjYjhXMzdVOXVLTEdxSm93SWlIaTFTWTBka1BkMjNTR19yZXZZckF5MGZJZXVHQ2IzS0wybHZB?oc=5"
     },
     {
-      "title": "「TikTokトレンド大賞2026」エンタメ部門賞（作品）に「映画ちいかわ」 大賞には選ばれたのはモナキ : 映画ニュース - 映画.com",
-      "title_zh": "《電影千川》榮獲「TikTok Trend Awards 2026」娛樂類獎（作品）大獎由 Monaki 獲得：電影新聞 - Movies.com",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9wZDRiOGVEN3YydmQ2d0Y3VWdvLTNNWXVuSHJ4dzFCM1pxNXJEOW8wRWIwYXV2VldhbU95Ym1QLWZMQ2NWM2g1aw?oc=5"
+      "title": "ちいかわ 第111話～第114話 「すき焼き」編｜アニメ／ヒーロー｜見逃し無料配信はTVer！人気の動画見放題 - TVer",
+      "title_zh": "千川第 111-114 集“壽喜燒” |動漫/英雄 |在 TVer 上免費播放錯過的劇集！無限觀看熱門影片 - TVer",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51M0YyZkRpNS1qVUl6WmFoSFlHWVRWNGs0UWE3MDQyOU1sdUxoanB6S3VOQlFKOWpIU0RmTm5jZHJZZ0tRRTBaR1hPSQ?oc=5"
     },
     {
-      "title": "ちいかわ、『TikTokトレンド大賞2026』でエンタメ部門賞 授賞式にちいかわ&ハチワレ&うさぎ登場でTikTokerたちが大興奮 - オリコンニュース",
-      "title_zh": "千川榮獲「2026 年 TikTok 趨勢獎」娛樂類獎項 千川、八劊和阿兔出現在頒獎典禮上，TikTokers 興奮不已 - Oricon 新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vSERwV0w3T2ZseXY0Z0pyZEdLV0lpRmtBNURqbFYyTEVNYTJmYXFDdHNqQzlOQzAtdHZqMVpjT05ibktxTGl6UEItT0l1cmhPTXZDQkpQU0R2MklOWWpnLS1BMVEwdw?oc=5"
+      "title": "「ちいかわ焼き」冬限定商品の12月販売スケジュールを“カレンダー形式”で公開｜ORICON NEWS｜Web東奥 - 東奥日報社",
+      "title_zh": "「Chikawaaki」冬季限定產品12月銷售時間表以「日曆形式」發佈 |公信榜新聞 | Web Tooku - Tooku Nipposha",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lSUZrOVY5eEdnYTIydnFmR2o1ZkxKbWhya3JHdWlVUFY5aWZuYktHazItOEthUTRpYXNNOE9WU2xIRVljc21LSXlwbHUtQWtOQVh6LWtSbWE?oc=5"
     },
     {
-      "title": "12/23開催 「ちいかわ」に続くIPはこれだ 企業が知りたいヒットコンテンツの秘密 - 日経ビジネス電子版",
-      "title_zh": "12/23舉辦 這是繼“Chiikawa”之後的下一個IP 企業想知道的熱門內容的秘密 - 日經商業在線版",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80bHlmY0pUbzNyekM1Wk1UV2ptUkViRlBDaVBxc2RMNWRUM3hOampyMHM4cW1XXzExbUdhZGRuUVN6UW1DQnVWV2RReFROc1l2VkI2dkRLNzd5SnFZMFpwLXVsQ0hHQVk?oc=5"
+      "title": "「あまり知らずに」 映画ちいかわ 人魚の島のひみつ ゆゆさんの映画レビュー（感想・評価） - 映画.com",
+      "title_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10czc1X3VOSFFDUGtoQ3JYNmJMOENkdTNVZ09oTTlZZ3c2RzQ1QVlqX2Q3LUJfZzk0T2pPZW1ic1ZYamRvQ1ltUjBtR0N3eDFOUWs2NDFfQmFWQQ?oc=5"
     },
     {
-      "title": "『映画ちいかわ』で話題…ナガノ氏のキャラ・くま＆パグ＆もぐコロが“配達員姿”に 「ナガノマーケット公式通販」開設5周年記念で限定マスコットが受注販売で登場 - 福井新聞社",
-      "title_zh": "《電影千井川》中的熱門話題…長野先生的角色熊、哈巴狗、毛九郎作為「送貨員」登場 紀念「長野市場官方郵購」開業五週年，限量吉祥物正在接受訂購 - 福井新聞社",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xVnJrcE5XX21pYnl4Qk1QdVR2ZDhkOFh6MEJzSk1tZU1yaXgwSnFGX19IRUttVV9CaEtUamFzNF9oS2N1dTlnMl96ZktQMENiaUNHa3hZa296YTdYcEE?oc=5"
+      "title": "ドリテック、「ちいかわ」デザインのデジタルスケールなどキッチングッズ2機種 - kakaku.com",
+      "title_zh": "Doritec，2 款廚房用品，包括採用「Chikawa」設計的數位秤 - kakaku.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SeFFFa2U2U29RNkI5cFVjTW0zc3lGczFvcFBSR0F2WFQxQmhhNUl6VzJRV0Q2NUhjY09mR0RHeTVEQklHdVRBMlZKcW1yVFdMUWNNek8wVFFvc3FKTl9KYmlvSlFINW41cE1hWWRB?oc=5"
+    },
+    {
+      "title": "『映画ちいかわ』で話題…ナガノ氏のキャラ・くま＆パグ＆もぐコロが“配達員姿”に 「ナガノマーケット公式通販」開設5周年記念で限定マスコットが受注販売で登場 - 毎日新聞",
+      "title_zh": "《電影千井川》中的熱門話題…長野先生的角色熊、哈巴狗、毛九郎作為「送貨員」登場 紀念「長野市場官方郵購」開業五週年，限量吉祥物正在接受訂購 - 每日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1TFJ4cVl0alVoQ1oxNVNlYVQ3SExKSDdoOEQtbnlxMWw2RTB4ck9rekNnNDJRMGpQY09HV2NOT3FIY3h0Vmx6cTF1UW9wdm1ibzdyUzRfV3JUU25jZVR0SFNFb3A4SWdy?oc=5"
     },
     {
       "title": "『映画ちいかわ』で話題…ナガノ氏のキャラ・くま＆パグ＆もぐコロが“配達員姿”に 「ナガノマーケット公式通販」開設5周年記念で限定マスコットが受注販売で登場 (オリコン) - Yahoo!ニュース",
       "title_zh": "《電影千井川》中的熱門話題…長野先生的角色熊、巴哥、莫古克洛作為「送貨員」登場 紀念「長野市場官方郵購」（Oricon）開業 5 週年，限量吉祥物正在接受訂購 - 雅虎！訊息",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVEZORDBRN0ppanVzYzJMbHV1Rkphbm9BY0NjT2ZxOVFDNkxDYVd2bjM1eDhhVDV4TzRwUUFBUWNYNDBrQXFKZnRmX0ZmeU5jeVd0X3BjM2R6TG1Nb1ZVVnJEX2ZXVTRJRlo2NTNFZkFWNTRfU0JRUUgxSmRULUFLa2o3dWVaLUN6YkFIcHRR?oc=5"
+    },
+    {
+      "title": "「ちいかわ」作者・ナガノ氏のキャラたちが配達員姿に！「ナガノマーケット公式通販」5周年記念マスコットが12月18日より受注開始 - インサイド",
+      "title_zh": "《Chiikawa》作者長野的角色打扮成送貨員！ 「長野市場官方郵購」5週年吉祥物將於12月18日開始接受訂購 - Inside",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82UFd4SUpBT1VQOEZwbDU0ZlF3U0Q1RWltNG9Md3pjTjYxZVZqTHZvUlhCellUaVpSU25Cb0RJYXVTMS11ZURRcDdpUVdzTVhSbjZTVHFFN1BnSGZiazV0SXVEUDJkUjN6d0E?oc=5"
+    },
+    {
+      "title": "ちいかわ「大人にも刺さる」話題の児童書『ちいかわ　お友だちとのつき合いかた』約12万部のヒット！ - ｄメニューニュース",
+      "title_zh": "千川的話題性兒童讀物《千川：如何與朋友相處》即使大人也很受歡迎，已售出約12萬冊！ - dmenu新聞",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZjNrblByZlNlXzRqRkRhZnN6cTd0b0dEOUhvQTdZM21GM3ZybHJiUWZVZjNzdWpSMFhQVkJEVXRudHVnY0YwT0d4WmtHbEIxNUhpbkRadE5vSDlUZU1DeGRWRF9LQWhVMFAwZE9MWlR5QUo0enBXYWxHbkQ5dWVuZGo3T3Q5Tmx5WXRKUUxTTU9GMF96cF9j0gGcAUFVX3lxTE5QdHpkQzg0X3lIV29UZEFXSnFiN1pVX1VmUFE0UFNKVTFXM242YkdGbkdJeU1hUmRQSjdDWWRScEVxQmpOaXFQR2EydFVSdDl0TDBubE5LWVdkaE8wb3FYM1NKNkxFZDVaaGc2aXduTi1VLXVQblBoQUV6LU1raHZ1anpLNE8xWVJRamdvQXkxTXdtb0tVX25zaWZKMA?oc=5"
+    },
+    {
+      "title": "セブン×ちいかわ「オリジナルA5ノート」がもらえるのはいよいよ5日から！ 栄養ドリンク・パウチゼリー3個購入で対象 - グルメ Watch",
+      "title_zh": "5號起終於可以拿到Seven x Chikawa「原廠A5筆記本」了！購買 3 種營養飲品/袋裝果凍即可享受優惠 - 美食觀察",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qLUJLbEs2SFl0VTVrMlBMOFJjaW1TUGtXVjNGYnlIT0lWNDJlQ1pEMnlEWTJISG5NbmVOc0JYWXUtNjNNbUxNV05WUU5sRFFlLXNidFVwVzJ6NWpVU2dGdk1ZeHRiWjZuM3c?oc=5"
+    },
+    {
+      "title": "空の旅にワクワクをお届け！「ちいかわジェット」お披露目会＆初便就航レポート｜LIVE ANA GROUP (ライブANAグループ） - ANA",
+      "title_zh": "為您的航空旅行帶來興奮！ 「Chiikawa Jet」揭幕派對暨首飛報告|即時全日空集團 - ANA",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EX0VYYV9hWFhxSEQ4ekszTlg4eHA4NDBaNTQ4eXZlMlZpN2o4NzhDSFpmdUxTeHlSanB0eHRrN09MR2ZkcTI4TllCcFYxVWR1UlRYT2FpWE5iOGlDQ2p0Z2lKWmtNZmxo?oc=5"
     }
   ],
   "ジョジョ": [
@@ -295,7 +295,7 @@
     },
     {
       "title": "アニメ『ジョジョの奇妙な冒険　スターダストクルセイダース』のグッズが全国の100円ショップで販売！",
-      "title_zh": "動畫《JOJO的奇妙冒險 星塵鬥士》週邊商品正在全國百元商店發售！",
+      "title_zh": "",
       "url": "https://jojo-portal.com/news/goods/683/"
     },
     {
@@ -320,7 +320,7 @@
     },
     {
       "title": "アニメ【ジョジョの奇妙な冒険 ファントムブラッド・戦闘潮流】 P.S.FAスーツコレクションが新登場！",
-      "title_zh": "",
+      "title_zh": "動漫【JoJo的奇妙冒險 幻血/戰鬥潮流】P.S.FA套裝現已上線！",
       "url": "https://jojo-portal.com/news/goods/682/"
     },
     {
@@ -336,19 +336,29 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0cC1qaVBvWWs3SHByS2JacGhTX29JWkJYdGM5b1BROWV4OWhsQkVJMExPLW5RSXRIM1NXWGpodE9tcWNsaDB0d0pGdEhQWnM3bkQ2d3ZOaFo5clBjTV9QclJGV25rOGc?oc=5"
     },
     {
-      "title": "『ゼルダの伝説』一番くじ発売 クオリティの高さにファン感激「どれも良すぎ」「まさにハズレなし」（ふたまん＋） - Yahoo!ニュース",
-      "title_zh": "《薩爾達傳說》一番簽正在發售，粉絲們對高品質感到興奮：「一切都那麼好」「你不會出錯」（Futaman+） - 雅虎！訊息",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KSG1fV3VCemlXQzhORVVuX0c0dzZacnpIaW5Vd1lqeEkzSWI2anlEanBtdUFIdVAtNmVYeVU4WjQwZmhaRVZ3S1g1bDZFb2FCd3FIeDNnNG5vQ2FEQzQ5T1lrVElwWElyanViM1RXd2Y4SndJTmdod0ppS1dOVWM?oc=5"
+      "title": "「ワンピース」新作一番くじは、“あにまる大集合”！ラストワン賞は「カルー」ビッグぬいぐるみ、揃えたくなる「超カルガモ部隊」アクスタも（インサイド） - Yahoo!ニュース",
+      "title_zh": "《海賊王》新一番久事是「動物大聚會」！最後一個獎品頒給了卡魯的大型毛絨動物，以及您想要收集的“超級斑嘴鴨隊”中的阿庫斯塔（內部） - 雅虎！訊息",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CREp5RENZTlFISGkwa3RxMWNlaGphcXhsQlVpNEFWck1yM05wQ1ptbUt0QmRPWlZBUXpXQmxfN09xLW0tS0pONlZ6REdpQ1dtZW5qN09GOWpuVHFZX1RyTGVlTTJxUlZPd1BsZXlTMWZTcE53ZnFGYk9LWndLVzg?oc=5"
     },
     {
-      "title": "「ゼルダの伝説」シリーズがテーマのハズレなし「一番くじ」に - au Webポータル",
-      "title_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rNWkyUmRlLWlNcjhpbHhiOHh3SzRNRTk5eGVGdGxOenBGaEhVS2J3Qi1KeHVHY0lnbXN0aFJ6NzhYbDV0WlNNeUkwTHdncklxeTAzMXJZZFB2TWJBVl9BQjdRQWs4U09teUFLTWVR?oc=5"
+      "title": "『ゼルダの伝説』一番くじ発売 クオリティの高さにファン感激「どれも良すぎ」「まさにハズレなし」 - au Webポータル",
+      "title_zh": "《薩爾達傳說》一番簽發，粉絲們對高品質感到興奮：「一切都那麼好」「不會出錯」 - au Web Portal",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KdHNCRjJ5bmRxUGxnTjV6dERqSDhsRnF4Ny1uZE96M2ROeXlvMWFRTFBHN2JZMWdHdG5na3MyaG02OXJBc1EtdlpIeVZjM0xPWHNmR3ozRHczSGNSbUhJRldGWVBpdkNCckZZRVdR?oc=5"
     },
     {
       "title": "「機動戦士ガンダムSEED」シリーズから、 最新作の一番くじが1月16日(土)より登場！ - アットプレス",
-      "title_zh": "「機動戰士高達SEED」系列的最新作品「一番久事」將於1月16日（星期六）開始販售！ - atpress",
+      "title_zh": "「機動戰士高達SEED」系列最新作品「一番久事」將於1月16日（星期六）開始販售！ - atpress",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE41TjgtdW9jYVpjT0NiU190Ql9BMEtlWG9ST1ZXRTU0dHJBSHVzMXdyQUJCaE16WlJXWHVvZl90am9GZVRRSEF5TXU4dmpMUQ?oc=5"
+    },
+    {
+      "title": "【一番くじ】12月5日発売情報！今週注目の一番くじをまるごと紹介【バンダイスピリッツ】 - SNKRDUNK",
+      "title_zh": "[一番久事] 12月5日發布訊息！介紹本週備受關注的一番簽約【Bandai Spirits】 - SNKRDUNK",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RZHdhcmJLVmRDM3lnUUVmbGRPWkgxWlVMbHhqQzZkZlBldnA3aGJpODJmd0FRX3lMUHpLTGhSQWVtVUhyQ25ueGNuNGg?oc=5"
+    },
+    {
+      "title": "「ゼルダの伝説」シリーズがテーマのハズレなし「一番くじ」に - Infoseek",
+      "title_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NcmRZTWprbFBJQ0tJSjRyOWluWjVtSUEzSngzcFJsQkxVNDc1ejhTV1g4UkVrMklQcXZ6eVpZUUZJWk95bG1hQWZ3VU9iLWFCSlI2TDRmMmUtSGcwODJkU2RjQ2tCM05CR0hj?oc=5"
     },
     {
       "title": "「一番くじ To LOVEる-とらぶる-ダークネス」が待望の再販決定！一番くじONLINEにて12月8日（火）11時より予約受付開始!! - 電撃ホビーウェブ",
@@ -356,66 +366,51 @@
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BRDRLNmVIQmJDVGw1SVpmUXFiQUJmXzRjQmZUUkVSSW53MGJRbEZBS2xYRTFBdnZQTEp2Z0FDaXNtQXQ0cmhFejI2M2tmNHFf?oc=5"
     },
     {
-      "title": "【一番くじ】12月5日発売情報！今週注目の一番くじをまるごと紹介【バンダイスピリッツ】 - SNKRDUNK",
-      "title_zh": "[一番久事] 12月5日发布信息！介紹本週備受關注的一番簽約【Bandai Spirits】 - SNKRDUNK",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RZHdhcmJLVmRDM3lnUUVmbGRPWkgxWlVMbHhqQzZkZlBldnA3aGJpODJmd0FRX3lMUHpLTGhSQWVtVUhyQ25ueGNuNGg?oc=5"
-    },
-    {
-      "title": "「一番くじ」の専門店が千葉ニュータウンに登場！ 『一番くじ公式ショップ 千葉ニュータウン店』 2026年12月10日(木)オープン - インサイド",
-      "title_zh": "「一番久事」專賣店在千葉新城開幕了！ 「一番簽約官方商店千葉新城店」將於2026年12月10日星期四開幕 - 內部",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfMUY3WklaWEJPeTZ2TndXRmxvd0w4a09Melk1eEllanpRSWR4VGlxWXNUWUxwa2h5ZGZPRFFzbFJyNXZ4WmJ1VWFDd1dQbVRGc3F1VTlnSnZRb1JHYWJXR1c2MGhvWUZPVTlLX0FzT2F1dw?oc=5"
-    },
-    {
-      "title": "「ゼルダの伝説」シリーズがテーマのハズレなし「一番くじ」に - J-CAST ニュース",
-      "title_zh": "《薩爾達傳說》系列主題「一番簽」不敗 - J-CAST News",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hRUZmZFYyOWJiRnFlR0NZVkw0Wi0tNkNoY3ltRkhFajBzS1ZNblBrM3hoN0lLNkI4WFBCVk95U0JtWVBWTC1mTkRkY3VxNTBZYzk1LTRWM0pCQ2RvYWJF0gFkQVVfeXFMTWwxUDlEaThvNDlUY3QtazhjcVBidnRqMktjc2dTU3d1cmxacFRHUXdKTi1XekJhMDFoMnNyYXV2MjhMakFyTnBkUjJGaUowSVlvNHhiT2RnVjV3WXJxNzJqclV4Wg?oc=5"
-    },
-    {
       "title": "「一番くじ『劇場版 薬屋のひとりごと 亡妃の秘宝』」本日より順次発売！（HOBBY Watch） - Yahoo!ニュース",
-      "title_zh": "「一番簽《劇場版：藥劑師的物語：亡妻的寶藏》將從今天起依序上映！（HOBBY Watch） - 雅虎新聞",
+      "title_zh": "",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ea0tiWmlkNWx3QUVBa3gxdnZhUVJPR2pNUWVwZ0l3dTNLWVNERVR6ZzJBcW5zMXlESmZOUzdlSk1tNHFxV2JlVXlGM2tXdldJZU9SQXFHYU5pMnA3LVRLTnRfdzNzeWlFWUJfT2Y0NXhRaU9BeWl3T2hWUGpMOU0?oc=5"
     },
     {
-      "title": "「コードギアス」新作一番くじが発売決定！皇帝ルルーシュやC.C.、ゼロとなった枢木スザクたちを立体化（インサイド） - Yahoo!ニュース",
-      "title_zh": "《Code Geass》新一番簽即將發售！魯魯脩大帝、C.C.、變成零的朱雀朱雀等人被製作成三維人物（內部） - 雅虎！訊息",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JSGtYeHgtdkF0RFMxYl9USFh3QUtiYk5EN0w5WEdWMW14WkVfMlA5c3ZLT1F4cm9RT1luRGZHQ01idFlweXZhMFgySlZ2QnpidHRrLXp5ODhIdDllUU9CeDhHeWUzTnd3Z1B6V1lWRGNRY2pzSkczQ0pnaGQzSFU?oc=5"
+      "title": "「これは欲しすぎる！」『超かぐや姫！』一番くじ発売決定 一部賞品公開にファン注目（マグミクス） - Yahoo!ニュース",
+      "title_zh": "「我太想要這個了！」 「超級輝夜姬！」 」一番簽即將發售，粉絲們正在關注部分獎品的發布（Magmix） - 雅虎新聞",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlbU5zOXBuUldtWDVrNVdwUUxldVJOWlBJbWlsaW5OSjVyTTFjRHlFS3NUNExSdm9VSWZma1IyclBnV29mMUpiNUpqVDJ0QUFsSTdUWW4ycW41X2NFOHRQQlVNelk3dDdzZWtTakRVcU1kOW4tbXEzX0piaGFxbW8?oc=5"
     },
     {
       "title": "「一番くじ ヱヴァンゲリヲン新劇場版：破」本日より順次発売！ - hobby Watch",
-      "title_zh": "《第一签新世纪福音战士新剧场版：Break》将从今天起依次上映！ - 愛好手錶",
+      "title_zh": "《第一簽新世紀福音戰士新劇場版：Break》將從今天起依序上映！ - 愛好手錶",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmcjFsSTVJOUlVS1RYYmNxYXJ4UnNsRGowcFdwYkxJOFQzUU5PZ211QkprT0tIdm50NWdnb2RSUnJiWi1ydFYxSjZrYnRZbTEwUzNtTjlvc0RlalBTSlB6QW81YlVrUGs?oc=5"
     },
     {
-      "title": "「進撃の巨人」新作一番くじが5月31日発売！“レベリオ襲撃”のエレン巨人や戦鎚、躍動感たっぷりな「リヴァイ フィギュア」が先行公開（インサイド） - Yahoo!ニュース",
-      "title_zh": "《進擊的巨人》新一番簽名將於5月31日發售！ 《Reverio Attack》泰坦艾倫、戰鎚、動感「利維手辦」提前公開（內） - 雅虎！訊息",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FVTVoQmZTd25GSzdQdmxlOUZCYjMwWWZWNUlpV3VlZFpkODgxZUhMTzRpUW1ZV3BZdldnc3picEQ0a29razVrUWo2eXpqQ2k4LXBEVUpjS2VSZ2hoSDJIaXF4eUtlQVlFSXo1VF9VeHhzM2oxMThkR1FydG5zSEU?oc=5"
+      "title": "「ジョジョ5部」新作一番くじが発売決定ッ！ジョルノやブチャラティ、スタンドたちが「MASTERLISE」で立体化（インサイド） - Yahoo!ニュース",
+      "title_zh": "《JoJo Part 5》新一番簽即將發售！喬魯諾、布加拉提和看台通過“MASTERLISE”（內部）變得三維 - 雅虎！訊息",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xUzEwMlllcG9uNlhkcW5Hdy1OTTFuNlRsY0J3UExoOXZsQTM1dUZVaDRQZjJfZnBzOEN5LUViOWhZaXh1aXJRV0dJaWpleF9NRTM3OEdPN1ZqX0FrMy1BeExHN25ROGppTTNsLURieDYwaFNEMXNOR3VqemhhZVU?oc=5"
+    },
+    {
+      "title": "「ゼルダの伝説」シリーズがテーマのハズレなし「一番くじ」に - au Webポータル",
+      "title_zh": "以「一番簽」為主題的《薩爾達傳說》系列 - au Web Portal",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rNWkyUmRlLWlNcjhpbHhiOHh3SzRNRTk5eGVGdGxOenBGaEhVS2J3Qi1KeHVHY0lnbXN0aFJ6NzhYbDV0WlNNeUkwTHdncklxeTAzMXJZZFB2TWJBVl9BQjdRQWs4U09teUFLTWVR?oc=5"
+    },
+    {
+      "title": "「これは欲しすぎる！」『超かぐや姫！』一番くじ発売決定 一部賞品公開にファン注目 (マグミクス) - Yahoo!ニュース",
+      "title_zh": "「我太想要這個了！」 「超級輝夜姬！」 」一番簽即將發售，部分獎品也將揭曉，引起粉絲關注（Magmix） - 雅虎新聞",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTER0d0dRWWxVZWZsWjJVcUFmbWhhR0g3bThBNnEwUjlfZnRFVVpHeXEtZ25uLXRVNm5aVXFMTmVLLUJEbHJyYlRDeEx6LWc4QTVtSmhPaFktbjVyeFBRWU5sOHQ3LVJOdENfaDNRREU0U2xfTEtXR05ud0JnMVRVQkswOEh3TTFXUDNqVzdn?oc=5"
+    },
+    {
+      "title": "新ブランドも登場 一番くじ『ガンダムSEED』全ラインナップ判明 どれも気になる！ (マグミクス) - Yahoo!ニュース",
+      "title_zh": "新品牌也出現了。一番久慈「鋼彈SEED」全陣容公開。我對他們所有人都感興趣！ (Magmix) - 雅虎！訊息",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRkE3ai1CTUtIZHFnalR3LUFpRkVjd28xUWt6ZUdJWVVFcmd6MFNTblFETkJfRXlWLTZvNUR1dVJXeUlsSmIxMjJOTzQyNk50ZzZ5TVVwR3o5R1phZE9XbktzcEhuaVJRa3ZDeFJmU0hGZ0pfMmxGQ1k5bjVJQm9tVWFZVTNHNUc2TlVEc05B?oc=5"
     },
     {
       "title": "ジョジョ第5部の一番くじが登場！ 「一番くじ ジョジョの奇妙な冒険 黄金の風 -STAND RUSH!-」が2027年5月1日に発売 - hobby Watch",
-      "title_zh": "JoJo Part 5 一番九來了！ 《一番九JoJo的奇妙冒險 黃金之風 -STAND RUSH!-》將於 2027 年 5 月 1 日發售 - hobby Watch",
+      "title_zh": "JoJo Part 5 一番九來了！ 《一番九JoJo的奇妙冒险 黄金之风 -STAND RUSH!-》将于 2027 年 5 月 1 日发售 - hobby Watch",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03QnRKdXY4b0NjSGNBc0stdHFDdzMyLXBmanZKWHBIOWZhVDZXeWY2SVgyeUN6bWhQRWRPQU42N0tIUnZEc0JHdl9jT0NjZXZFaXhpalUyRGZTNjFtcFd5YkNxN3F5UWM?oc=5"
-    },
-    {
-      "title": "「超かぐや姫！」一番くじ が発売決定！並べて飾りたい「かぐや」「 酒寄彩葉 」「月見ヤチヨ」フィギュアが先行公開（インサイド） - Yahoo!ニュース",
-      "title_zh": "「超級輝夜姬！」一番簽即將發售！想要並排展示的「輝夜」、「坂賴綾」、「八千代月見」手辦提前公開（內） - Yahoo!訊息",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5ajUtNXc5Y01ENmU3U2hXTlBycDdTekwzM0xQTWdhSjExWlpxeHNQOEFldXZfSFFfc25MVWpZbWJkV0ZQcTNwbjhQT3p5dnFvb1EtS1BGWEpyczgwWjBXekJaV0EwNURCaVNTY1AtRGZkVWZXall3OWFISTUwLTg?oc=5"
-    },
-    {
-      "title": "『ゼルダの伝説』一番くじ発売 クオリティの高さにファン感激「どれも良すぎ」「まさにハズレなし」 - au Webポータル",
-      "title_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KdHNCRjJ5bmRxUGxnTjV6dERqSDhsRnF4Ny1uZE96M2ROeXlvMWFRTFBHN2JZMWdHdG5na3MyaG02OXJBc1EtdlpIeVZjM0xPWHNmR3ozRHczSGNSbUhJRldGWVBpdkNCckZZRVdR?oc=5"
     }
   ],
   "ジャンプ": [
     {
       "title": "「JUMP SHOP」が手がけるブランド『RofJ BY JUMP SHOP』がアミュプラザ博多に期間限定オープン！ - フクリパ",
-      "title_zh": "“JUMP SHOP”创立的品牌“RofJ BY JUMP SHOP”将在博多Amu Plaza限期开业！ - 福里帕",
+      "title_zh": "「JUMP SHOP」創立的品牌「RofJ BY JUMP SHOP」將在博多Amu Plaza限期開幕！ - 福里帕",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnQnN1SHVQSG1XU09lX1hiNWZSdFhicXBEcE9XNUlzdl8xRkp3aW1WVUJaVWs5amwwb2dQVTAxODFOTF9PQlQyRS14S2ZTTWFrbUUyM3FR?oc=5"
-    },
-    {
-      "title": "『週刊少年ジャンプ』平均発行部数100万部割れ 1994年12月は最高653万部記録 - 山陽新聞",
-      "title_zh": "《週刊少年Jump》平均發行量低於100萬份；1994年12月發行量創歷史新高653萬份 - 山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdEI3V09WQzdfNEFDSElBMzJmUnVLOU1XRVRvUm80R1FvX1FOckJWbHlnMEtCTEdJczNQeHFHa3ZYaUgyODRDOHJjOGFERldicmVXTFQzMVJOT2gtNFZfVU9MbGg1c2ZxV1Ffa2VOUTAxUWRRU0F4allXai1lRngyal9sVjAtZWFZQ0E?oc=5"
     },
     {
       "title": "【ONE PIECE NEWS】「週刊少年ジャンプ」で今後展開予定の『ONE PIECE』連載30周年企画を発表！ - ONE PIECE.com",
@@ -423,14 +418,9 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DT3BHdy1BS2RrYkxfUzVoQ2V3UjNYRW1hY2NVeEtZWlVRS0w3d1hValZPU2lIQnhWczRucm5lRDk0aEZJbXdmb2lqeUFfVkdyZkl0aDR3?oc=5"
     },
     {
-      "title": "漫画『さむわんへるつ』Kindleで50％オフ。1～5巻まとめて1430円、『週刊少年ジャンプ』注目のラジオ×ラブコメを一気読みしてみては？ - ファミ通",
-      "title_zh": "漫畫「Samuwan Heruts」在 Kindle 上有 50% 折扣。只要1,430日圓第1捲至第5卷，何不一次讀完《週刊少年JUMP》的熱門廣播×浪漫喜劇呢？ -《Fami通》",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QQ1o5b2YtaldmaldOM08yVk1LbUZfNnZ6TDh4T09YYm9iX3llbjh4cDZZN184akRXT2Fpckkwb3JieWVEMlRmZnhIdmxsaUJ5em94ZXFhOA?oc=5"
-    },
-    {
-      "title": "少年ジャンプ新作アイテム登場☆ 孫悟飯はロンT、ルフィやナルトはポチ袋に！「HUNTER×HUNTER」と「BLEACH」は幻想的なカードに♪ - Infoseek",
-      "title_zh": "少年Jump的新商品現已上市☆孫悟飯穿著羅恩T卹，路飛和鳴人在布袋！ 「HUNTER×HUNTER」和「BLEACH」都是很棒的卡片♪ - Infoseek",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFUjNxSkI5aW9jSC1IbjctcVhTRDNTZ0dsendFWUZXYWJXdUxLbkI0UkhXcnNVbG00Z0twc0N0WTBFQWVWdXZrVnZ3Z01MbXlNUGFDZWdrQkswSjdjTTRuWnpHV2Q?oc=5"
+      "title": "『週刊少年ジャンプ』漫画家＆タレント、『新婚さんいらっしゃい！』登場 前代未聞“お互いのファン”関係5年→告白までの長すぎる軌跡 - 山陽新聞",
+      "title_zh": "《週刊少年JUMP》漫畫家兼藝人，「歡迎新婚夫婦！」 」出現長達5年史無前例的「互粉」關係 → 告白之路太漫長 - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zenFNamlleHNHNjFwQ2l0Q0tDbXJkRTB1Z3M2N2JwSXNLMGMwdDRUalphUUhRV25EcEtGY3pnMnlXR05QNXZneDRCaGRfYzBBaE5vY09Fc2NqQWdGSjY4VWEtTGVOSWxPQ1FJM2FqWFVrTVJY?oc=5"
     },
     {
       "title": "「JUMP SHOP」が手がけるライフスタイルブランド『RofJ BY JUMP SHOP』が約1年ぶりに博多に帰ってくる!2026年12月12日(土)よりアミュプラザ博多にて期間限定オープン!(2026年11月30日12時0分) - 大分合同新聞",
@@ -439,38 +429,23 @@
     },
     {
       "title": "ゆらゆら揺れるジャッジマンなど！JUMP SHOP TVアニメ『呪術廻戦』新商品8種 - Dtimes",
-      "title_zh": "摇摆的法官等等！ JUMP SHOP TV動畫《柔術回戰》8款新品 - Dtimes",
+      "title_zh": "搖擺的法官等等！ JUMP SHOP TV動畫《柔術回戰》8款新品 - Dtimes",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBhZjdTbFhtS0JnX1otY0NCel9zb3kyeDBPTHh4OFJfc2Q0YzVXOFY5aWpXQkdVRHJuQ0JZYjg0WGplT201Ync?oc=5"
     },
     {
-      "title": "TVアニメ『呪術廻戦』のキャラクターやモチーフを取り入れた新商品8種が登場!全国のJUMP SHOPとJUMP SHOPオンラインにて2026年12月11日(金)発売 - AERA DIGITAL",
-      "title_zh": "融入電視動畫《柔術會戰》中的角色和圖案的八款新產品現已上市！ 2026 年 12 月 11 日星期五在全國 JUMP SHOP 和 JUMP SHOP Online 發售 - AERA DIGITAL",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLb1ZxbmFCNXh2REdCVndwa3lUZEUxRFFQNE1QTDlHaFBVRzZkTUNVQThOclJvUndwUFNLcG1od3hSUDVDeDZNazJETVhNdjNo?oc=5"
+      "title": "「呪術廻戦」日車の領域展開・ジャッジマンがゆらゆら～！赤ちゃんパンダは音が鳴る♪ ユニークな新作グッズ登場 - ニコニコニュース",
+      "title_zh": "《柔術迴旋》日叉領域擴張：審判官搖擺！熊貓寶寶發出聲音♪獨特的新商品發布 - Nico Nico 新聞",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Mb1RNU3AxZnJRWDRJUVRsR3FrZkQzUXdqbjNzb25pR2YtMlJ2SE9zb0xBZFRzMm1uSnAxM1pWblhLSzlfejRUd1YzcUJRa0MwY1VuVmk4d2ozZVloT3hyaTZmbjJHclNmYm1Jd2ctMnJ0UU1VYmc?oc=5"
     },
     {
-      "title": "『週刊少年ジャンプ』漫画家＆タレント、『新婚さんいらっしゃい！』登場 前代未聞“お互いのファン”関係5年→告白までの長すぎる軌跡 - 山陽新聞",
-      "title_zh": "《週刊少年JUMP》漫畫家兼藝人，「歡迎新婚夫婦！」 」出現長達5年史無前例的「互粉」關係 → 告白之路太漫長 - 山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xalZBaXlDSC16elVwQ1B0RF9NdUxOSjdVNVVVUFdjaWhPcE5oXzdmbTZlZTZZYUVpdWJfaWI1T0RCSGp3REdxclFGejBvcGpDcE9LTHl0MkNSbVZxczdfVjhpdHJrQ3lUVF8wS0xxYVR5OVVi?oc=5"
+      "title": "漫画『さむわんへるつ』Kindleで50％オフ。1～5巻まとめて1430円、『週刊少年ジャンプ』注目のラジオ×ラブコメを一気読みしてみては？ - ファミ通",
+      "title_zh": "漫畫「Samuwan Heruts」在 Kindle 上有 50% 折扣。只要1,430日圓第1捲至第5卷，何不一次讀完《週刊少年JUMP》的熱門廣播×浪漫喜劇呢？ -《Fami通》",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QQ1o5b2YtaldmaldOM08yVk1LbUZfNnZ6TDh4T09YYm9iX3llbjh4cDZZN184akRXT2Fpckkwb3JieWVEMlRmZnhIdmxsaUJ5em94ZXFhOA?oc=5"
     },
     {
-      "title": "JUMP SHOP限定!!パッケージリニューアルした「四星球チョコクランチ」「仙豆スナック」が登場!! - ドラゴンボールオフィシャルサイト",
-      "title_zh": "JUMP SHOP獨家！ ！推出重新设计的“四星球巧克力脆饼”和“仙女零食”包装！ ！ - 七龍珠官方網站",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UbWtKWjlsNjI1OTQ0U2hXSkdhZ185YTQ1ckFTbllSTHc2SWU2azFfSGE3OXdGT2Fqb0hnWFdBV05sa1g1R2tpZ0daVFVldmxWZXdJbHRkSFRQTkdlZ2U4?oc=5"
-    },
-    {
-      "title": "「週刊少年ジャンプ」に異変　連載作品のアニメ化不足で100万部は維持できるか - ｄメニューニュース",
-      "title_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFByNl9xM0x3YVd3OUxYMGJkYUVSSmNSRmhESlRzejFIaktyakx4QWpqNGFGbm9NbXB2dnpFWEdqcDFVdXplbzZVVmJlUWE1TE1UYktjVklRWFJTUGFqSEVLX0xxUUhXRXdSYkNvZGZyaGVHQdIBd0FVX3lxTFBIWUtlcENjVFpNNkRlT0lvM2VsOERqT1VwU0JUV0lFY185UExTbm9OQ2JRSXZLc2s1aGxwR3RKSHdqNml3MW1rclBpZE1aNXh0WEtYZnRVcjRPbllzT1FvOHZyWVR4MVBSX0o2WWxRSVgwNVZwUXpV?oc=5"
-    },
-    {
-      "title": "『週刊少年ジャンプ』初の100万部割れより深刻…紙は売れず､電子でも稼げない中小･零細出版社の行く末 - PRESIDENT Online（プレジデントオンライン）",
-      "title_zh": "比《週刊少年Jump》首次銷量不足100萬冊更嚴重…不能賣紙、不能電子賺錢的中小出版商的未來 - PRESIDENT Online",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wRF9nLThqdm9wQmFMQjQyTnQwZXBna016VjJCb3R2VEZNV01iMXE3ZHNMWUoxQ2p0QlZwbkZTMm82ejdIQ2lEeTFpUHBmazJnMkM0TTlpcTQ?oc=5"
-    },
-    {
-      "title": "「週刊少年ジャンプ」33号の付録に連載29周年記念『ONE PIECEカードゲーム』が登場！電子版「週刊少年ジャンプ」定期購読者限定の「応募者全員サービス」も！ - ONE PIECE.com",
-      "title_zh": "系列紀念29週年的《海賊王卡牌遊戲》現已在《周刊少年JUMP》第33期附錄中公開！還有僅限《週刊少年Jump》電子版訂閱者的「面向所有申請者的服務」！ -海賊王.com",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XdjNneGNjTm5va0hSZlVvTXVlbVhtSzU1NHpyYUxiLXIyM3RqNXV1NnpmSFg0VHlrTFZDNU92LUZvemxDZGsyaHI3cWJ2cTRuTnV3X013?oc=5"
+      "title": "少年ジャンプ新作アイテム登場☆ 孫悟飯はロンT、ルフィやナルトはポチ袋に！「HUNTER×HUNTER」と「BLEACH」は幻想的なカードに - アニメ！アニメ！",
+      "title_zh": "少年Jump的新商品現已上市☆孫悟飯穿著羅恩T卹，路飛和鳴人在Pochibukuro！ 「HUNTER×HUNTER」和「BLEACH」成為夢幻卡牌 - 動漫！日本卡通！",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5adnJVdXZmbHlxM19DTVF3blNpelU4b3ZEZGVvb0pwemdpNUdpZzRUV0RCNklKU3gyTXRZSDYyMlhnTXBIYlVQdVVjUVpTY21CbWlZSWM3Z1MwczQ5RS1hMGRn?oc=5"
     },
     {
       "title": "N-INE（ナイン）、『ONE PIECE』と『週刊少年ジャンプ』のLINE公式アカウントで116巻発売記念キャンペーンを開始！ - PR TIMES",
@@ -478,9 +453,34 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9yRDJocU5fLTdMMjdUTFRpVlFlOFhRaGo4LUdHb0J4VEpRVGZEUVNFTGdrSldRZTI2Z3pYaU1BUmhHWkZRS2lKNXlBNTRPdWd6RHY4NThHU0R6Q2pKWEYxWmNua3otVjZiS0E?oc=5"
     },
     {
-      "title": "JUMP SHOP限定!!「DELICIOUS 菜館 中華風おかき」が発売決定!! - ドラゴンボールオフィシャルサイト",
-      "title_zh": "JUMP店獨家！ ！ 「美味彩官中式岡崎」即將上市！ - 七龍珠官方網站",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJT0t2Z2xqbS1BQ0VSNzBTcklpMHB3U0p1aXdjdGMxR19vY05HaGJiNjJlN3VXTXJXblVGWGhGaVREYVdsOFNhdzd0QnpPbTZVa2gyTlNlVms3M2ZraUI4?oc=5"
+      "title": "JUMP SHOP限定!!パッケージリニューアルした「四星球チョコクランチ」「仙豆スナック」が登場!! - ドラゴンボールオフィシャルサイト",
+      "title_zh": "JUMP SHOP獨家！ ！推出重新設計的「四星球巧克力脆餅」和「仙女零食」包裝！ ！ - 七龍珠官方網站",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UbWtKWjlsNjI1OTQ0U2hXSkdhZ185YTQ1ckFTbllSTHc2SWU2azFfSGE3OXdGT2Fqb0hnWFdBV05sa1g1R2tpZ0daVFVldmxWZXdJbHRkSFRQTkdlZ2U4?oc=5"
+    },
+    {
+      "title": "『週刊少年ジャンプ』平均発行部数100万部割れ 1994年12月は最高653万部記録 - 山陽新聞",
+      "title_zh": "《週刊少年Jump》平均發行量低於100萬份；1994年12月發行量創歷史新高653萬份 - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdEI3V09WQzdfNEFDSElBMzJmUnVLOU1XRVRvUm80R1FvX1FOckJWbHlnMEtCTEdJczNQeHFHa3ZYaUgyODRDOHJjOGFERldicmVXTFQzMVJOT2gtNFZfVU9MbGg1c2ZxV1Ffa2VOUTAxUWRRU0F4allXai1lRngyal9sVjAtZWFZQ0E?oc=5"
+    },
+    {
+      "title": "『週刊少年ジャンプ』初の100万部割れより深刻…紙は売れず､電子でも稼げない中小･零細出版社の行く末 - PRESIDENT Online（プレジデントオンライン）",
+      "title_zh": "比《週刊少年Jump》首次銷量不足100萬冊更嚴重…不能賣紙、不能電子賺錢的中小出版商的未來 - PRESIDENT Online",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wRF9nLThqdm9wQmFMQjQyTnQwZXBna016VjJCb3R2VEZNV01iMXE3ZHNMWUoxQ2p0QlZwbkZTMm82ejdIQ2lEeTFpUHBmazJnMkM0TTlpcTQ?oc=5"
+    },
+    {
+      "title": "『呪術廻戦』ジャッジマンがゆらゆら揺れるキーホルダーに！JUMP SHOP新商品全8種が12月11日発売 - にじめん",
+      "title_zh": "「柔術會戰」審判官變成了搖擺的鑰匙鏈！ JUMP SHOP全8新品將於12月11日發售 ​​- Nijimen",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZNHJGdzFtM3Z2YlRkZmk0d3FraWRFUXhvWTJ1aXMzcjZEY2Z1MnNRZlRvY2MzQUljN2h0NEl5Z1VNVTlONExDLVlXT3NrbjNpU3lzeGxfQQ?oc=5"
+    },
+    {
+      "title": "悟飯Tシャツやポチ袋の新作が博多に登場！RofJ BY JUMP SHOP『RofJ BY JUMP SHOP POP UP SHOP in HAKATA』 - Dtimes",
+      "title_zh": "新悟飯T恤和布袋袋現已在博多發售！ RofJ BY JUMP SHOP 『RofJ BY JUMP SHOP 博多快閃店』 - Dtimes",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAwWm81N29zSGFDTlNGT3l2allYVDFleGJPVUxIMVZWR0ZhaEE2THBLelpQYVloMW1sQ1hJeElMeld0ZzRUdGc?oc=5"
+    },
+    {
+      "title": "「週刊少年ジャンプ」に異変　連載作品のアニメ化不足で100万部は維持できるか - ｄメニューニュース",
+      "title_zh": "《週刊少年JUMP》出了問題──連載作品動畫缺失，能否維持100萬冊？ -d 菜單新聞",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFByNl9xM0x3YVd3OUxYMGJkYUVSSmNSRmhESlRzejFIaktyakx4QWpqNGFGbm9NbXB2dnpFWEdqcDFVdXplbzZVVmJlUWE1TE1UYktjVklRWFJTUGFqSEVLX0xxUUhXRXdSYkNvZGZyaGVHQdIBd0FVX3lxTFBIWUtlcENjVFpNNkRlT0lvM2VsOERqT1VwU0JUV0lFY185UExTbm9OQ2JRSXZLc2s1aGxwR3RKSHdqNml3MW1rclBpZE1aNXh0WEtYZnRVcjRPbllzT1FvOHZyWVR4MVBSX0o2WWxRSVgwNVZwUXpV?oc=5"
     }
   ],
   "ポケカ": [
@@ -495,9 +495,9 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPczI1RFc2bFRpVVBZMkNEal9oRnZGY3FxTVgwNmZ2QzhVRHcyMjlnS2RCdEMzU2RfSkQ4cm5NTTNlN1JVYkVpU21SNl9uQUFhUzhPSTh0Z1RUdXQ5UWxDWmtkMUZUeF9QZDNjNnpKOVVSWkRaa0VObkJRR0lVQzJxTTEtb3dIWTd4Q1ROUGFBVEVRNUNHZ29GVWpubHVHZXZoYWhVMElCRFhldHROWGRkQlpUa2JCZlhhV0E?oc=5"
     },
     {
-      "title": "『ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION』追加抽選販売の受付開始 12月7日まで（リアルサウンド） - Yahoo!ニュース",
-      "title_zh": "「精靈寶可夢卡牌遊戲 MEGA 擴充包 30 週年慶典」追加抽籤銷售開始接受申請，直至 12 月 7 日（真實聲音） - 雅虎！訊息",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vdGxjdm4tdUdvWW5pVUhtS3dEa0ZhbV91d0FKaU50V1NYNU5iSUNDQjJvb05XOWNadmw2eERvYjlWYUpXMnFMZ3BwSVd5eUlkOG1tZ2trVjZVSnVPTHg4M2R2QWRFOWF1QS1aVWlwOWJXWkNxNVZxVlVKZ0REZ3c?oc=5"
+      "title": "懐かしさあふれる！1996年発売のポケモンキッズが復刻、「ピカチュウ」「リザードン」など全11種 - インサイド",
+      "title_zh": "充滿懷舊之情！ 1996年發售的《Pokemon Kids》重印，有「皮卡丘」、「噴火龍」等11種 - Inside",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CRkV5RlhBSlFrZ3F2Y3l0UGhPaXhaTzBOdFk2dnJJVmNIdGV6eFpIa1pxaXNfN3ljRllGakZ2QmM1dURlZjQ0R19MNEVsWkZUUGhEdWZnMUVjcE4tY01HMll4Y0JfTjNCWkE?oc=5"
     },
     {
       "title": "11月27日（金）発売のポケモンカードゲーム関連商品の販売方法について - ポケットモンスターオフィシャルサイト",
@@ -510,19 +510,9 @@
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rYTVkODVGUUtEZXhCQkRRUjMwc2dkRmFVX3NyWU03OWFhczF6QnNEQnJ4UXJyOWRRb1c4RnVyWXpOWWF6dnV0YW9TUTY?oc=5"
     },
     {
-      "title": "ポケカ新弾の発売スケジュール2026！次の発売はいつ？2027年の予想も - トレカプロ株式会社",
-      "title_zh": "Pokeka 2026 年新品發佈時間表！下一個版本什麼時候發布？ 2027 年預測 - Trading Card Co., Ltd.",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DUWVndnN0LWpvWmRiX1E1M1NuSVR2a2hHX3BRMXZsbEV4V192TS0zakJxMEdrSFIwRE9FZkNqczdCSWdHakxlV2pTVklOaGVZOTliNDBSemlScUkxYjNzMg?oc=5"
-    },
-    {
       "title": "サイコロポケモンバトル「プラコロ」に進化セットが12月5日発売！進化で戦略性がアップ - Nintendo DREAM WEB",
       "title_zh": "骰子寶可夢對戰「Pracolo」的進化套裝將於12月5日發售！進化改進策略 - Nintendo DREAM WEB",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xOTV2ZURnV0UwYVoxcnV0V3FycWJsNUEtRXlzLWhidGtTSm5zSllDVURqX2pSUkY2RGFpRmtOZEdPNEdBN3ZCTExRdk00TTBOV0YzYXl3?oc=5"
-    },
-    {
-      "title": "光沢仕様の「プロモ版 ピカチュウ」が、ポケモン史の黎明期を伝える貴重な一枚としてヘリテージ・オークションズに登場 - ニコニコニュース",
-      "title_zh": "光滑的“皮卡丘促銷版”出現在Heritage Auctions，作為傳達神奇寶貝早期歷史的珍貴作品 - Nico Nico 新聞",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82d0VuRFc1ZGxwUWdRcTB1OGl5Q1l4TXNzV0ltbFZNck82RUFKaHQ1X3l3QWhDNm5vdFhJeHhIeVdtVjhFWHBNTEJrdm15VVo5dEhvWHlZWEhTNFV0cU5CaTh0bVBIa2NJ?oc=5"
     },
     {
       "title": "【予約情報】カードラボ池袋店予約受付中商品（12/3更新） / 池袋店の店舗ブログ - カードラボ",
@@ -530,9 +520,9 @@
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5JMXlVanVNUmxISjlFcm5kS1hHaFd5VHFFOXRpZks0czdrYXZtX0JVdW11Ynl2Q2ktZnowWGo2N1pPQ0JYTnAwejln?oc=5"
     },
     {
-      "title": "1996年発売のポケモンキッズが復刻！「ピカチュウ」「リザードン」など、懐かしさあふれる全11種 - インサイド",
-      "title_zh": "1996年發售的《精靈寶可夢小子》重印！ 「皮卡丘」、「噴火龍」等 11 種充滿懷舊氣息的類型 - Inside",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGQUstYVpEZUdraVJibVBLUXRWUk5xQVBkOEZta2dObzZxbW1wOGZmazRmODJ5YXNxbUpKcWw4YXVXNG0wTXpuTmIwalg5MUhXQktpaVRUcXoySzA3a2VEYjVJNWZTamFhNFE?oc=5"
+      "title": "『ポケカ』のカードイラストを基に立体化！カードと一緒に飾れる台座付きフィギュア新作「30th CELEBRATION」が抽選販売 - Yahoo!ニュース",
+      "title_zh": "以《Pokeka》的卡牌插畫為基礎的立體化！附有可與卡片一起展示的底座的新手辦“30th CELEBRATION”將以抽籤方式出售 - Yahoo!消息",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CbDhDR3JmdjFybkFJRXNFVjh4OEJua1d0QjhyYUxfZnBldUM1TjN2LUdYR3R4X2x0TkJWNjhaNVBIRUsxTkwxeGF6NUk3UW5ESm9yYmk2ZU05NTRnRmg0NU84Ri1sYjJYSm5TckhKM28tM3Y0cjRIVjFLcHRBa2M?oc=5"
     },
     {
       "title": "【ポケカ】『ハドウシーカー』SAR/AR/SRまとめ。メガルカリオZexや『北斗の拳』の原哲夫先生が描くマキシの熱血を収録【11月27日発売】 - ファミ通",
@@ -540,31 +530,41 @@
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE90R1hSTGlBMnNCRGxQRUtUWVd4MURabUpWeVpXU251RW5pOHZnLUdKWlhKWER4c1VLVENTVGh3T2NUTUlQWWlKTVV4RldRYkNJb0xtSzdyRQ?oc=5"
     },
     {
-      "title": "【ポケカ】30th CELEBRATIONの再販はいつ？再販入荷情報まとめ【12/4更新】 - SNKRDUNK",
-      "title_zh": "[Pokeka] 30th CELEBRATION何時轉售？转售到货信息汇总 [12/4 更新] - SNKRDUNK",
+      "title": "ポケモンカードゲーム MEGAシリーズの新たな拡張パック「ハドウシーカー」が、2026年11月27日（金）に発売！ - ふくおかナビ",
+      "title_zh": "寶可夢卡牌遊戲 MEGA 系列的新資料片「Hadowseeker」將於 2026 年 11 月 27 日星期五發布！ - 福岡導航",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5MeDBxc0VPWmdfVjU5QWZCc2VEN1hXLUg3aUx0QkdmTmZPakNHOTA3YTBKMnJsX09oRkFpSndXTW9Uc3ZQNElkZWh3?oc=5"
+    },
+    {
+      "title": "ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」，事前抽選販売を全国のポケモンセンターで実施。9月11日23：59まで受け付け - 4Gamer.net",
+      "title_zh": "精靈寶可夢卡牌遊戲MEGA擴充包「30th CELEBRATION」將在全國精靈寶可夢中心透過抽籤提前發售。 9 月 11 日 23:59 前接受 - 4Gamer.net",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1feDFwVjZJYUl1TnZYRFdKZGowSXlhdzlzaDhIUlR3cmc2UXExYXpOYkRJSGx4a1FJMFdHcFVacTFNNWNsYmdNcnRhd1JLelVRbXN0UlRRYVMyRlBvX0xKVXE5UQ?oc=5"
+    },
+    {
+      "title": "【ポケモンカードゲーム MEGA 拡張パック「ハドウシーカー」販売のご案内】｜ローソン公式サイト - LAWSON",
+      "title_zh": "【精靈寶可夢卡牌遊戲MEGA擴充包「Hadowseeker」發售資訊】|羅森官方網站 - 羅森",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MVVo3aDEtUjc4ZzhFYnZFM0loRTU5TzBQTUJEblB0UkY1bmZZNWZDbmhZZ3BmWUdiWGVmRURTRmliVnU3X19UaXdpTlRCUjNuOUpIVTRYdDAtZGtRdnpTUEVQYTlveVFsYlpnRUliekZSMV8yUXFWSnkxMA?oc=5"
+    },
+    {
+      "title": "【ポケカ】30th CELEBRATIONの再販はいつ？再販入荷情報まとめ【12/5更新】 - SNKRDUNK",
+      "title_zh": "[Pokeka] 30th CELEBRATION何時轉售？轉售到貨資訊總表 [12/5 更新] - SNKRDUNK",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1SWnFNcTVjUjg5WmlqZ29zcTVDZWNVa2dRTzZJRlh0NFFjN0U2RWFkVi1WV2pGSFIwV2ZqUkFzUE95Y19udnViaW1kNV8?oc=5"
+    },
+    {
+      "title": "1996年発売のポケモンキッズが復刻！「ピカチュウ」「リザードン」など、懐かしさあふれる全11種 - インサイド",
+      "title_zh": "1996年發售的《精靈寶可夢小子》重印！ 「皮卡丘」、「噴火龍」等 11 種充滿懷舊氣息的類型 - Inside",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGQUstYVpEZUdraVJibVBLUXRWUk5xQVBkOEZta2dObzZxbW1wOGZmazRmODJ5YXNxbUpKcWw4YXVXNG0wTXpuTmIwalg5MUhXQktpaVRUcXoySzA3a2VEYjVJNWZTamFhNFE?oc=5"
     },
     {
       "title": "7月31日（金）発売ポケモンカードゲーム関連商品の事前抽選について - ポケットモンスターオフィシャルサイト",
       "title_zh": "關於 7 月 31 日星期五發售的《精靈寶可夢》卡牌遊戲相關產品的預抽籤 - 精靈寶可夢官方網站",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVmZpYmxhQzAydmhZdUVHeTVUN0NfeFRUbWZvcnpxdzRxeVZQT2l3Y0wyaURfUFRoUmpVUEwzdXJaZk9IcVNISTctNmNiWnQzQXRlLWIwc1pSeC1HRFdiZUlrbFNTR1hCYXVmazhfdVQ4UzFvNWltSjgtQTl5M1hJZFM3eDRLQ1E?oc=5"
-    },
-    {
-      "title": "『ポケカ』のカードイラストを基に立体化！カードと一緒に飾れる台座付きフィギュア新作「30th CELEBRATION」が抽選販売 - Yahoo!ニュース",
-      "title_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CbDhDR3JmdjFybkFJRXNFVjh4OEJua1d0QjhyYUxfZnBldUM1TjN2LUdYR3R4X2x0TkJWNjhaNVBIRUsxTkwxeGF6NUk3UW5ESm9yYmk2ZU05NTRnRmg0NU84Ri1sYjJYSm5TckhKM28tM3Y0cjRIVjFLcHRBa2M?oc=5"
-    },
-    {
-      "title": "「ポケモンカードゲーム 30th CELEBRATION」関連商品 抽選への今後の手続き・お問い合わせについて - カードラボ",
-      "title_zh": "《精靈寶可夢卡牌遊戲 30th CELEBRATION》相關產品 關於抽籤的今後手續及諮詢 - Card Lab",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvTVJ5SEZ5aVBMdFVwa2xNRUw5azR4OURzU3BSSXhUaGVEY0IwaklMSGtDMUJ3WTFvV1NFMVRmMlZMYjFBelFSOUt5VU5OWFFfUFlZ?oc=5"
     }
   ],
   "ワンピカード": [
     {
-      "title": "【ワンピースカード】EAST BLUEの予約・抽選情報まとめ【12/4更新】 - SNKRDUNK",
-      "title_zh": "[海賊王卡] EAST BLUE 預約/抽籤資訊摘要 [12/4 更新] - SNKRDUNK",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1YSi13YWU5dHB4SXMwVzJVTEtMTUQ3dEh0Si1NckhsWUFtLW5oZWYwLWJVN3g2SXVjQThwcmxCbVR4dUVoeXNWTlEzVzU?oc=5"
+      "title": "【ワンピースカード】世界最強の戦士の予約・抽選情報まとめ【8/21更新】 - SNKRDUNK",
+      "title_zh": "【海賊王卡】世界最強戰士預約及抽獎資訊總整理【8/21更新】 - SNKRDUNK",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBVcXJtXzNBLUZrZ2pZR3ZUblhLV2NHQ2MtMXlmbnZHV011Z0c5N0QyTGVLSFcwTlNlVlRjUXhGeFNHWW1WZVBoaHRCMDY?oc=5"
     },
     {
       "title": "【ONE PIECE NEWS】「週刊少年ジャンプ」で今後展開予定の『ONE PIECE』連載30周年企画を発表！ - ONE PIECE.com",
@@ -572,9 +572,14 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DT3BHdy1BS2RrYkxfUzVoQ2V3UjNYRW1hY2NVeEtZWlVRS0w3d1hValZPU2lIQnhWczRucm5lRDk0aEZJbXdmb2lqeUFfVkdyZkl0aDR3?oc=5"
     },
     {
-      "title": "【12月2日更新】ワンピースカード抽選情報まとめ2026｜最新の予約・再販・倍率・当選の注意点まとめ - Goal.com",
+      "title": "【12月4日更新】ワンピースカード抽選情報まとめ2026｜最新の予約・再販・倍率・当選の注意点まとめ - Goal.com",
       "title_zh": "",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYVF6a08zVEtNVGdBSVV6NHF1S1pKUVI2R1ZOcVhFRjRzNXZvUHZCZkhLR3N5RDV2LWNBcGl6YXVQWkNEb1l0dllSWTdfaWpuNmREQmwzVFZSMWdXNXlERHZ3eEs0cHZSQXc3QVV6TlJFVjBldW9ET0ZjalZVSjcwMVFheXplekVFM1hydGRET3oyS25yUmFKS21ieFd1Q2ZXNW9sUXhhSG56Q0xrdjMzSUtyTG9FeEJoVk9F?oc=5"
+    },
+    {
+      "title": "【ワンピースカード】EAST BLUEの予約・抽選情報まとめ【12/4更新】 - SNKRDUNK",
+      "title_zh": "[海賊王卡] EAST BLUE 預約/抽籤資訊摘要[12/4更新] - SNKRDUNK",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1YSi13YWU5dHB4SXMwVzJVTEtMTUQ3dEh0Si1NckhsWUFtLW5oZWYwLWJVN3g2SXVjQThwcmxCbVR4dUVoeXNWTlEzVzU?oc=5"
     },
     {
       "title": "【ONE PIECEカードゲーム 最新情報】明日10月31日(土)にエクストラブースターパック ONE PIECE Heroines Edition vol.2【EB-05】が新発売！ - ONE PIECE.com",
@@ -582,19 +587,14 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yTERUTVBTcjNyRGF0LXQ0R2xyWWdUQU9aQ0dsX1NDWTVwV184bEwycmoyck9YNG5UeWpTVmxSdlh5MXk3N2NHR1d4elVWSjVObkZxdjBB?oc=5"
     },
     {
+      "title": "【ワンピカード】新パック“EAST BLUE”がAmazonで招待リクエスト受付中。“東の海（イーストブルー）”がテーマ、シャンクスやバギーを収録 - ファミ通",
+      "title_zh": "【海賊王卡】新卡包「EAST BLUE」現已在亞馬遜接受邀請。 「東海（東藍）」主題，包括香克斯和巴吉 - Fami通",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aNDZDaDE2YlZnWnppeFh0YmFDYTZFNXp2ZG9ncm5nR1JYbmVLQ0NMRWwzdkNscVhwYTBxSzRxMFJNWDhJbGxRbjhodkNRNFpwYXdoUjVwWQ?oc=5"
+    },
+    {
       "title": "【ワンピースカード】世界最強の戦士の再販はいつ？再販入荷情報まとめ【12/2更新】 - SNKRDUNK",
       "title_zh": "【海賊王卡牌】世界最強戰士什麼時候轉賣？轉售到貨資訊總表 [12/2 更新] - SNKRDUNK",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGX2NQWGZfY2NvUzhaQTBjYldoXzZqVGNmbVNSQmtCWmxyam9FWDlXMW5fTk5ETjUtU2RmbzQ5ZThPQlRtVWlZYnAtZFQ?oc=5"
-    },
-    {
-      "title": "【予約情報】カードラボ池袋店予約受付中商品（12/3更新） / 池袋店の店舗ブログ - カードラボ",
-      "title_zh": "【預約資訊】Card Lab池袋店商品接受預約（12/3更新）/池袋店部落格 - Card Lab",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jQllhZlU2WnF2TTJLU1o3bnl1cjNFbVhVLXkyaW5HdGVFamVMSkRSSVM2ZlU1bWdDMklDT0VoLUo0OThRZThpdkpVWk1Va3N6bVN3NUp2V2tVdHliSXc?oc=5"
-    },
-    {
-      "title": "『ワンピース カードゲーム』“ONE PIECE DAY'26”記念商品がプレバンで3次予約！特別な「ルフィ」と「ドン！！カード」の2枚セット - インサイド",
-      "title_zh": "《海賊王卡牌遊戲》「ONE PIECE DAY'26」紀念商品第三次開始接受預訂！特別“路飛”和“唐!!卡”2件套 - 內部",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43ZnljWms5c0xzeEF6ZU9fdWo4NVVoQmE2bXRTZmF0OEZpNHhXeU9IUC1OcHlpTGdPVnIwdVlaTlBHRVdycmVxbzBVMzh3djJHQ1RhZENPajV1c2J1cXp4UUk4bjlmcW94Y1E?oc=5"
     },
     {
       "title": "【ONE PIECEカードゲーム 最新情報】本日11月6日(金)配信の特別番組にて多数の新情報を公開！ - ONE PIECE.com",
@@ -602,19 +602,14 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lNTdzYlA5XzdkNW80MzlZX2d4cWFQVVJ5b1V1VWFTUjQ3eWItVGh2TVIyb1A2RHJzTWkyOHNSVDBsNEVQTTR5cDB4M3NfMWhmcl9nVldB?oc=5"
     },
     {
-      "title": "【ワンピースカード】EAST BLUEの当たりランキング/買取相場/封入率/レア別相場/値段まとめ【2027年1月30日発売】 - SNKRDUNK",
-      "title_zh": "[海賊王卡] EAST BLUE 中獎排名/購買市場價格/收錄率/按稀有度劃分的市場價格/價格匯總【2027 年 1 月 30 日發布】 - SNKRDUNK",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1nSlM0eXJrRkEyN3FKN25KUklTSTg2ZVdWeG82a2lsUG1pbVNlQUo1eFdESmdWbVRUdTFtc2JEZGM5VUNOZWtPOTJ5elk?oc=5"
-    },
-    {
       "title": "【ONE PIECEカードゲーム 最新情報】明日7月11日(土)に6色スタートデッキ【ST-31】～【ST-36】が新発売！ - ONE PIECE.com",
       "title_zh": "【海賊王卡牌遊戲最新資訊】全新6色起始牌組【ST-31】至【ST-36】將於明天7月11日（星期六）發售！ -海賊王.com",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxTkNDeGNJeDFROVpxTHhDeG1jT19mc3hqSXRmdldkMVU5QU5LMDdpTjEzWFB3WU4wdFZSVUNTSVpHc3J3ZExzUVVfV0huU0hGa0RaNUp3?oc=5"
     },
     {
-      "title": "【ワンピースカード】神の支配の予約・抽選情報まとめ【11/18更新】 - SNKRDUNK",
-      "title_zh": "【海賊王卡】神之法則預約及抽籤資訊總表【11/18更新】 - SNKRDUNK",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1hQWhGWEJ2Z3VaZmdHMGhNSHBVNUFtSzJ2WDVqb3RjdWdzNzZSb24yRklfdktLZ2N1MHpfQlNRT20zTTByUlFOdHZHNzE?oc=5"
+      "title": "【ワンピースカード】マガジンルフィの買取・相場価格と値段推移｜ONE PIECE magazine 特集 週刊少年ジャンプとONE PIECE 020 付録 - SNKRDUNK",
+      "title_zh": "【海賊王卡牌】雜誌路飛購買/市場價格及價格趨勢| ONE PIECE 雜誌特輯 周刊少年 Jump 和 ONE PIECE 020 附錄 - SNKRDUNK",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9iYkRPdXlYT1drN01CTm5JZlVhRUVuVUVRZ2NlMXhKVFA0NWduU3RPaXNSMmxLUkpaU3pLeHdzTXNpbkFndTV0VjRBWWk?oc=5"
     },
     {
       "title": "【ONE PIECEカードゲーム 最新情報】ブースターパック 世界最強の戦士【OP-17】発売記念イベントが開催決定！ - ONE PIECE.com",
@@ -622,19 +617,24 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UcHA1bVNHUmpfa1JFUnBJM2lmY3RZNVNzQ1o2UEZtLVpZTmNpdU1JbjEwU0xjZWsyMGwxYTFsX2xDaFJXZmlLOG13U0lKcWZHTnFZTDBB?oc=5"
     },
     {
+      "title": "【ワンピースカード】神の支配の予約・抽選情報まとめ【11/18更新】 - SNKRDUNK",
+      "title_zh": "【海賊王卡】神之法則預約及抽籤資訊總表【11/18更新】 - SNKRDUNK",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1hQWhGWEJ2Z3VaZmdHMGhNSHBVNUFtSzJ2WDVqb3RjdWdzNzZSb24yRklfdktLZ2N1MHpfQlNRT20zTTByUlFOdHZHNzE?oc=5"
+    },
+    {
       "title": "【ONE PIECEカードゲーム 最新情報】ONE PIECE BASE SHOPにてカードコレクション第2弾の先行販売が決定！ - ONE PIECE.com",
-      "title_zh": "【海賊王卡牌遊戲最新情報】第二張卡牌集已在ONE PIECE BASE SHOP決定預售！ -海賊王.com",
+      "title_zh": "【海賊王卡牌遊戲最新情報】第二張卡牌集已決定在ONE PIECE BASE SHOP預售！ -海賊王.com",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zakNucGhTcGdraWl3YThYVDQxdUtmMDhCN1c4S015OFNZZHdDQ3o5bGdPOEg3NW5kTV85MXk3WUZIREdtcVdpcUh6THZSMUFaSVE1QnpR?oc=5"
+    },
+    {
+      "title": "【ワンピースカード】EAST BLUEの当たりランキング/買取相場/封入率/レア別相場/値段まとめ【2027年1月30日発売】 - SNKRDUNK",
+      "title_zh": "[海賊王卡] EAST BLUE 中獎排名/購買市場價格/收錄率/按稀有度劃分的市場價格/價格匯總【2027 年 1 月 30 日發布】 - SNKRDUNK",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1nSlM0eXJrRkEyN3FKN25KUklTSTg2ZVdWeG82a2lsUG1pbVNlQUo1eFdESmdWbVRUdTFtc2JEZGM5VUNOZWtPOTJ5elk?oc=5"
     },
     {
       "title": "【ONE PIECEカードゲーム 最新情報】明日8月22日(土)にブースターパック 世界最強の戦士【OP-17】が新発売！ - ONE PIECE.com",
       "title_zh": "【海賊王卡牌遊戲最新情報】全新補充包世界最強戰士【OP-17】將於明日8月22日（週六）發售！ -海賊王.com",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHMGR3ZHY5MUZ3Yl9IQWE4TEF4S0JzWkczcGV6aTlqM1pxc2xYT1BGTUVfT0xuekp1M1VIaG9jVkJjTVJUYTZySjlhemZ1cXZQMnhBS1Vn?oc=5"
-    },
-    {
-      "title": "【ONE PIECEカードゲーム 最新情報】「BANDAI CARD GAMES ネクストプラン発表会2026.06」にて最新情報解禁！ - ONE PIECE.com",
-      "title_zh": "【海賊王卡牌遊戲最新資訊】最新資訊將在「BANDAI CARD GAMES Next Plan發表會2026.06」公開！ -海賊王.com",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YR3FOQXUtY2JOTlpVeUYtUk95MUVTT1BqWlpON25Rcm1WaFZiNVFZQTZYX3phV1RXREhiUkpLMFE2WklGUS1oTW91dnZ1c2NfX0d6Rm93?oc=5"
     }
   ]
 }
