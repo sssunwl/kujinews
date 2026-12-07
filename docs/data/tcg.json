@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:54:59.800069+09:00",
+  "generated_at": "2026-12-07T14:16:44.208228+09:00",
   "pokemon": [
     {
       "id": "pkm_https_www_pokemon_card_com_ex_m7_2b7b0b",
@@ -662,20 +662,6 @@
       "url": "https://www.yugioh-card.com/japan/products/#cg2088",
       "buy_url": "",
       "stores": ""
-    },
-    {
-      "id": "ygo_cg2128",
-      "game": "yugioh",
-      "category": "スペシャルパック",
-      "title": "UTILITY SELECTION",
-      "date": "2026-08-08",
-      "date_raw": "2026年8月8日(土)",
-      "month_key": "2026-08",
-      "price": "1パック 396円",
-      "image_url": "images/tcg/ygo_cg2128.png",
-      "url": "https://www.yugioh-card.com/japan/products/ut01/",
-      "buy_url": "",
-      "stores": ""
     }
   ],
   "dbfw": [
@@ -690,20 +676,6 @@
       "price": "￥240(税込)",
       "image_url": "images/tcg/dbfw_01_422.png",
       "url": "https://www.dbs-cardgame.com/fw/jp/products/01_422.html",
-      "buy_url": "",
-      "stores": ""
-    },
-    {
-      "id": "dbfw_01_401",
-      "game": "dbfw",
-      "category": "",
-      "title": "STORY BOOSTER 01 [ST01]",
-      "date": "2026-08-08",
-      "date_raw": "2026.08.08",
-      "month_key": "2026-08",
-      "price": "￥330(税込)",
-      "image_url": "images/tcg/dbfw_01_401.png",
-      "url": "https://www.dbs-cardgame.com/fw/jp/products/01_401.html",
       "buy_url": "",
       "stores": ""
     },
