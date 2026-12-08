@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:16:36.105247+09:00",
+  "generated_at": "2026-12-08T18:03:46.166003+09:00",
   "months": [
     {
       "key": "2011-02",
@@ -6456,19 +6456,6 @@
       "label": "2026年9月",
       "items": [
         {
-          "id": "sanrio-hw2026",
-          "title": "Happyくじ『Sanrio characters PUNKS Party 〜Halloween2026〜』",
-          "brand": "Happyくじ",
-          "url": "https://www.h-kuji.com/goods/sanrio-hw2026/",
-          "month_key": "2026-09",
-          "ip_tags": [],
-          "date": "2026-09-18",
-          "price": null,
-          "official_url": "https://www.h-kuji.com/goods/sanrio-hw2026/",
-          "image_url": "https://www.h-kuji.com/wp-content/uploads/2026/08/SHW26_ImgCut_S_0819_02.jpg",
-          "end_date": null
-        },
-        {
           "id": "miku-2026-aquarium",
           "title": "グッスマくじ 初音ミク 2026 アクアリウム",
           "brand": "グッスマくじ",
@@ -6695,44 +6682,6 @@
           "end_date": null
         },
         {
-          "id": "nekotoshimobe",
-          "title": "ねことしもべ オンラインくじ",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/nekotoshimobe/",
-          "month_key": "2026-12",
-          "ip_tags": [],
-          "date": "2026-12-17",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/nekotoshimobe/",
-          "image_url": "https://kujibikido.com/lp/nekotoshimobe/img/og.png"
-        },
-        {
-          "id": "reborn_monochrome",
-          "title": "TVアニメ『家庭教師ヒットマンREBORN!』モノクロ衣装くじ",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/reborn_monochrome/",
-          "month_key": "2026-12",
-          "ip_tags": [
-            "REBORN!"
-          ],
-          "date": "2026-12-17",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/reborn_monochrome/",
-          "image_url": "https://kujibikido.com/lp/reborn_monochrome/img/og.png"
-        },
-        {
-          "id": "tongari",
-          "title": "TVアニメ『とんがり帽子のアトリエ』オンラインくじ",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/tongari/",
-          "month_key": "2026-12",
-          "ip_tags": [],
-          "date": "2026-12-17",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/tongari/",
-          "image_url": "https://kujibikido.com/lp/tongari/img/og.png"
-        },
-        {
           "id": "avdd",
           "title": "Happyくじ / MARVEL『アベンジャーズ / ドゥームズデイ』",
           "brand": "Happyくじ",
@@ -6782,18 +6731,6 @@
           "image_url": "https://kujibikido.com/lp/fate-go_2/img/og.png"
         },
         {
-          "id": "growupshow",
-          "title": "アニメ「グロウアップショウ ～ひまわりのサーカス団～」オンラインくじ",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/growupshow/",
-          "month_key": "2026-12",
-          "ip_tags": [],
-          "date": "2026-12-24",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/growupshow/",
-          "image_url": "https://kujibikido.com/lp/growupshow/img/og.png"
-        },
-        {
           "id": "hikarugashinda_3",
           "title": "【再々販】「光が死んだ夏」オンラインくじ",
           "brand": "くじ引き堂",
@@ -6804,18 +6741,6 @@
           "price": null,
           "official_url": "https://kujibikido.com/lp/hikarugashinda_3/",
           "image_url": "https://kujibikido.com/lp/hikarugashinda_3/img/og.png"
-        },
-        {
-          "id": "lovelive_aqours_marinestyle",
-          "title": "『ラブライブ！サンシャイン!!』オンラインくじ Ver.LoveLive!Days ～Marine Style～",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/lovelive_aqours_marinestyle/",
-          "month_key": "2026-12",
-          "ip_tags": [],
-          "date": "2026-12-24",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/lovelive_aqours_marinestyle/",
-          "image_url": "https://kujibikido.com/lp/lovelive_aqours_marinestyle/img/og.png"
         },
         {
           "id": "mobpsycho_2",
@@ -6897,6 +6822,18 @@
           "image_url": "https://kujibikido.com/lp/ao-buta2026mai/img/og.png"
         },
         {
+          "id": "edgerunners_2",
+          "title": "【再販】サイバーパンク: エッジランナーズ オンラインくじ",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/edgerunners_2/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": "2027-01-05",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/edgerunners_2/",
+          "image_url": "https://kujibikido.com/lp/edgerunners_2/img/og.png"
+        },
+        {
           "id": "geass_king",
           "title": "コードギアス 反逆のルルーシュ オンラインくじ side KING",
           "brand": "くじ引き堂",
@@ -6935,6 +6872,54 @@
           "image_url": "https://kujibikido.com/lp/pichipichipitch_3/img/og.png"
         },
         {
+          "id": "railgun_t_mikoto7",
+          "title": "「とある科学の超電磁砲T」御坂美琴アクリルくじ",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/railgun_t_mikoto7/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": "2027-01-05",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/railgun_t_mikoto7/",
+          "image_url": "https://kujibikido.com/lp/railgun_t_mikoto7/img/og.png"
+        },
+        {
+          "id": "shadow-garden_6",
+          "title": "【再販】TVアニメ「陰の実力者になりたくて！」オンラインくじ ～漆黒の降誕祭～",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/shadow-garden_6/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": "2027-01-05",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/shadow-garden_6/",
+          "image_url": "https://kujibikido.com/lp/shadow-garden_6/img/og.png"
+        },
+        {
+          "id": "spice_and_wolf_3",
+          "title": "「狼と香辛料 MERCHANT MEETS THE WISE WOLF」 ホロくじ Vol.3",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/spice_and_wolf_3/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": "2027-01-05",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/spice_and_wolf_3/",
+          "image_url": "https://kujibikido.com/lp/spice_and_wolf_3/img/og.png"
+        },
+        {
+          "id": "sugushinu-2026",
+          "title": "TVアニメ『吸血鬼すぐ死ぬ2』フィギュアスケートくじ",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/sugushinu-2026/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": "2027-01-05",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/sugushinu-2026/",
+          "image_url": "https://kujibikido.com/lp/sugushinu-2026/img/og.png"
+        },
+        {
           "id": "tokyoghoul_4",
           "title": "TVアニメ『東京喰種トーキョーグール』オンラインくじ vol.2",
           "brand": "くじ引き堂",
@@ -6969,6 +6954,45 @@
           "price": null,
           "official_url": "https://kujibikido.com/lp/kimishinu_mimibd/",
           "image_url": "https://kujibikido.com/lp/kimishinu_mimibd/img/og.png"
+        },
+        {
+          "id": "capkuji_MHWilds_resale",
+          "title": "モンスターハンターワイルズ くじ 【再販】",
+          "brand": "カプくじ",
+          "url": "https://capcom-capkujionline.com/lp/MHWilds_resale/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": null,
+          "price": null,
+          "official_url": "https://capcom-capkujionline.com/lp/MHWilds_resale/",
+          "image_url": "https://capcom-capkujionline.com/lp/MHWilds_resale/img/og.png",
+          "end_date": "2027-01-22"
+        },
+        {
+          "id": "capkuji_memoryofkenji_s",
+          "title": "逆転裁判 メモリーオブ検事 くじ【再販】",
+          "brand": "カプくじ",
+          "url": "https://capcom-capkujionline.com/lp/memoryofkenji_s/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": null,
+          "price": null,
+          "official_url": "https://capcom-capkujionline.com/lp/memoryofkenji_s/",
+          "image_url": "https://capcom-capkujionline.com/lp/memoryofkenji_s/img/og.png",
+          "end_date": "2027-01-15"
+        },
+        {
+          "id": "capkuji_pometone",
+          "title": "ポメトーン くじ",
+          "brand": "カプくじ",
+          "url": "https://capcom-capkujionline.com/lp/pometone/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": null,
+          "price": null,
+          "official_url": "https://capcom-capkujionline.com/lp/pometone/",
+          "image_url": "https://capcom-capkujionline.com/lp/pometone/img/og.png",
+          "end_date": "2027-01-08"
         },
         {
           "id": "magic_revo",
@@ -12698,6 +12722,25 @@
           "price": null,
           "official_url": "https://www.h-kuji.com/goods/sanrio-holiday/",
           "image_url": "https://www.h-kuji.com/wp-content/uploads/2025/10/S_Wntr_Bnnr_1031_01.jpg",
+          "end_date": null
+        }
+      ]
+    },
+    {
+      "key": "unknown",
+      "label": "発売月未定",
+      "items": [
+        {
+          "id": "grogu",
+          "title": "Happyくじ / STAR WARS™ 『グローグーといっしょ』2027年2月下旬 より発売",
+          "brand": "Happyくじ",
+          "url": "https://www.h-kuji.com/goods/grogu/",
+          "month_key": null,
+          "ip_tags": [],
+          "date": null,
+          "price": null,
+          "official_url": "https://www.h-kuji.com/goods/grogu/",
+          "image_url": "https://www.h-kuji.com/wp-content/uploads/2026/11/8cff82431c772056b50e61d169615490.jpg",
           "end_date": null
         }
       ]
