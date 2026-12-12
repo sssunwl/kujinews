@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:52:44.584751+09:00",
+  "generated_at": "2026-12-12T22:00:25.269733+09:00",
   "pokemon": [
     {
       "id": "pkm_https_www_pokemon_card_com_ex_m7_2b7b0b",
@@ -666,20 +666,6 @@
   ],
   "dbfw": [
     {
-      "id": "dbfw_01_422",
-      "game": "dbfw",
-      "category": "",
-      "title": "ブースターパック BRIGHTNESS OF HOPE [FB11]",
-      "date": "2026-09-12",
-      "date_raw": "2026.09.12",
-      "month_key": "2026-09",
-      "price": "￥240(税込)",
-      "image_url": "images/tcg/dbfw_01_422.png",
-      "url": "https://www.dbs-cardgame.com/fw/jp/products/01_422.html",
-      "buy_url": "",
-      "stores": ""
-    },
-    {
       "id": "dbfw_01_477",
       "game": "dbfw",
       "category": "",
@@ -718,6 +704,20 @@
       "price": "￥1,650(税込)",
       "image_url": "images/tcg/dbfw_01_479.png",
       "url": "https://www.dbs-cardgame.com/fw/jp/products/01_479.html",
+      "buy_url": "",
+      "stores": ""
+    },
+    {
+      "id": "dbfw_01_422",
+      "game": "dbfw",
+      "category": "",
+      "title": "ブースターパック BRIGHTNESS OF HOPE [FB11]",
+      "date": "2026-09-12",
+      "date_raw": "2026.09.12",
+      "month_key": "2026-09",
+      "price": "￥240(税込)",
+      "image_url": "images/tcg/dbfw_01_422.png",
+      "url": "https://www.dbs-cardgame.com/fw/jp/products/01_422.html",
       "buy_url": "",
       "stores": ""
     },
