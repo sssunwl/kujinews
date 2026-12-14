@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:52:25.975172+09:00",
+  "generated_at": "2026-12-14T20:37:51.033216+09:00",
   "months": [
     {
       "key": "2011-02",
@@ -6713,18 +6713,6 @@
           "image_url": "https://kujibikido.com/lp/arcana_15th/img/og.png"
         },
         {
-          "id": "edgerunners_2",
-          "title": "【再販】サイバーパンク: エッジランナーズ オンラインくじ",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/edgerunners_2/",
-          "month_key": "2027-01",
-          "ip_tags": [],
-          "date": "2027-01-05",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/edgerunners_2/",
-          "image_url": "https://kujibikido.com/lp/edgerunners_2/img/og.png"
-        },
-        {
           "id": "railgun_t_mikoto7",
           "title": "「とある科学の超電磁砲T」御坂美琴アクリルくじ",
           "brand": "くじ引き堂",
@@ -6952,6 +6940,18 @@
           "official_url": "https://www.h-kuji.com/goods/narumiya/",
           "image_url": "https://www.h-kuji.com/wp-content/uploads/2026/12/566a1bf5bac35fc63d46fae0ba9ac254.jpg",
           "end_date": null
+        },
+        {
+          "id": "akira_bd2026",
+          "title": "TVアニメ「ヒカルの碁」塔矢アキラBirthdayくじ2026",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/akira_bd2026/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": "2027-01-12",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/akira_bd2026/",
+          "image_url": "https://kujibikido.com/lp/akira_bd2026/img/og.png"
         },
         {
           "id": "capkuji_MHWilds_resale",
