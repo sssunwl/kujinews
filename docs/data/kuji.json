@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T20:37:51.033216+09:00",
+  "generated_at": "2026-12-16T02:41:51.254806+09:00",
   "months": [
     {
       "key": "2011-02",
@@ -6737,18 +6737,6 @@
           "image_url": "https://kujibikido.com/lp/shadow-garden_6/img/og.png"
         },
         {
-          "id": "spice_and_wolf_3",
-          "title": "「狼と香辛料 MERCHANT MEETS THE WISE WOLF」 ホロくじ Vol.3",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/spice_and_wolf_3/",
-          "month_key": "2027-01",
-          "ip_tags": [],
-          "date": "2027-01-05",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/spice_and_wolf_3/",
-          "image_url": "https://kujibikido.com/lp/spice_and_wolf_3/img/og.png"
-        },
-        {
           "id": "sugushinu-2026",
           "title": "TVアニメ『吸血鬼すぐ死ぬ2』フィギュアスケートくじ",
           "brand": "くじ引き堂",
@@ -6954,56 +6942,16 @@
           "image_url": "https://kujibikido.com/lp/akira_bd2026/img/og.png"
         },
         {
-          "id": "capkuji_MHWilds_resale",
-          "title": "モンスターハンターワイルズ くじ 【再販】",
-          "brand": "カプくじ",
-          "url": "https://capcom-capkujionline.com/lp/MHWilds_resale/",
+          "id": "future-diary",
+          "title": "「未来日記」20周年記念オンラインくじ",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/future-diary/",
           "month_key": "2027-01",
           "ip_tags": [],
-          "date": null,
+          "date": "2027-01-12",
           "price": null,
-          "official_url": "https://capcom-capkujionline.com/lp/MHWilds_resale/",
-          "image_url": "https://capcom-capkujionline.com/lp/MHWilds_resale/img/og.png",
-          "end_date": "2027-01-22"
-        },
-        {
-          "id": "capkuji_memoryofkenji_s",
-          "title": "逆転裁判 メモリーオブ検事 くじ【再販】",
-          "brand": "カプくじ",
-          "url": "https://capcom-capkujionline.com/lp/memoryofkenji_s/",
-          "month_key": "2027-01",
-          "ip_tags": [],
-          "date": null,
-          "price": null,
-          "official_url": "https://capcom-capkujionline.com/lp/memoryofkenji_s/",
-          "image_url": "https://capcom-capkujionline.com/lp/memoryofkenji_s/img/og.png",
-          "end_date": "2027-01-15"
-        },
-        {
-          "id": "capkuji_pometone",
-          "title": "ポメトーン くじ",
-          "brand": "カプくじ",
-          "url": "https://capcom-capkujionline.com/lp/pometone/",
-          "month_key": "2027-01",
-          "ip_tags": [],
-          "date": null,
-          "price": null,
-          "official_url": "https://capcom-capkujionline.com/lp/pometone/",
-          "image_url": "https://capcom-capkujionline.com/lp/pometone/img/og.png",
-          "end_date": "2027-01-08"
-        },
-        {
-          "id": "capkuji_volleyball7",
-          "title": "2026バレーボール男子日本代表くじ",
-          "brand": "カプくじ",
-          "url": "https://capcom-capkujionline.com/lp/volleyball7/",
-          "month_key": "2027-01",
-          "ip_tags": [],
-          "date": null,
-          "price": null,
-          "official_url": "https://capcom-capkujionline.com/lp/volleyball7/",
-          "image_url": "https://capcom-capkujionline.com/lp/volleyball7/img/og.png",
-          "end_date": "2027-01-08"
+          "official_url": "https://kujibikido.com/lp/future-diary/",
+          "image_url": "https://kujibikido.com/lp/future-diary/img/og.png"
         },
         {
           "id": "magic_revo",
