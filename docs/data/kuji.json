@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:41:51.254806+09:00",
+  "generated_at": "2026-12-16T19:37:56.577087+09:00",
   "months": [
     {
       "key": "2011-02",
@@ -6501,19 +6501,6 @@
           "end_date": null
         },
         {
-          "id": "spv-bb-2026",
-          "title": "MARVEL『SPIDER-MAN: SPIDER-VERSE』 / Happyくじ「BE@RBRICK」",
-          "brand": "Happyくじ",
-          "url": "https://www.h-kuji.com/goods/spv-bb-2026/",
-          "month_key": "2026-10",
-          "ip_tags": [],
-          "date": "2026-10-03",
-          "price": null,
-          "official_url": "https://www.h-kuji.com/goods/spv-bb-2026/",
-          "image_url": "https://www.h-kuji.com/wp-content/uploads/2026/08/ead62a2802a9c1f4579d45b0d1bb0b4b.jpg",
-          "end_date": null
-        },
-        {
           "id": "101dalmatians",
           "title": "Happyくじ『Disney 101匹わんちゃん』",
           "brand": "Happyくじ",
@@ -6693,6 +6680,19 @@
           "official_url": "https://www.h-kuji.com/goods/haikyu2026/",
           "image_url": "https://www.h-kuji.com/wp-content/uploads/2026/12/HQ2026_Bnr_N-01.jpg",
           "end_date": null
+        },
+        {
+          "id": "tankchair-anime",
+          "title": "BS11×KOTOBUKIYA コトブキヤくじ TVアニメ『TANK CHAIR-戦車椅子-』",
+          "brand": "コトブキヤくじ",
+          "url": "https://kuji.kotobukiya.co.jp/lp/tankchair-anime/",
+          "month_key": "2026-12",
+          "ip_tags": [],
+          "date": null,
+          "price": null,
+          "official_url": "https://kuji.kotobukiya.co.jp/lp/tankchair-anime/",
+          "image_url": null,
+          "end_date": "2026-12-18"
         }
       ]
     },
@@ -6725,18 +6725,6 @@
           "image_url": "https://kujibikido.com/lp/railgun_t_mikoto7/img/og.png"
         },
         {
-          "id": "shadow-garden_6",
-          "title": "【再販】TVアニメ「陰の実力者になりたくて！」オンラインくじ ～漆黒の降誕祭～",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/shadow-garden_6/",
-          "month_key": "2027-01",
-          "ip_tags": [],
-          "date": "2027-01-05",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/shadow-garden_6/",
-          "image_url": "https://kujibikido.com/lp/shadow-garden_6/img/og.png"
-        },
-        {
           "id": "sugushinu-2026",
           "title": "TVアニメ『吸血鬼すぐ死ぬ2』フィギュアスケートくじ",
           "brand": "くじ引き堂",
@@ -6759,6 +6747,18 @@
           "price": null,
           "official_url": "https://kujibikido.com/lp/utena/",
           "image_url": "https://kujibikido.com/lp/utena/img/og.png"
+        },
+        {
+          "id": "oonotaro",
+          "title": "おおのたろう 成長の思い出 オンラインくじ",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/oonotaro/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": "2027-01-06",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/oonotaro/",
+          "image_url": "https://kujibikido.com/lp/oonotaro/img/og.png"
         },
         {
           "id": "adashima_3",
@@ -6952,6 +6952,71 @@
           "price": null,
           "official_url": "https://kujibikido.com/lp/future-diary/",
           "image_url": "https://kujibikido.com/lp/future-diary/img/og.png"
+        },
+        {
+          "id": "tomandjerry6",
+          "title": "Happyくじ『TOM and JERRY FUNNY ART!』6",
+          "brand": "Happyくじ",
+          "url": "https://www.h-kuji.com/goods/tomandjerry6/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": "2027-01-23",
+          "price": null,
+          "official_url": "https://www.h-kuji.com/goods/tomandjerry6/",
+          "image_url": "https://www.h-kuji.com/wp-content/uploads/2026/12/TJ6_Bnr_N2.jpg",
+          "end_date": null
+        },
+        {
+          "id": "capkuji_MHWilds_resale",
+          "title": "モンスターハンターワイルズ くじ 【再販】",
+          "brand": "カプくじ",
+          "url": "https://capcom-capkujionline.com/lp/MHWilds_resale/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": null,
+          "price": null,
+          "official_url": "https://capcom-capkujionline.com/lp/MHWilds_resale/",
+          "image_url": "https://capcom-capkujionline.com/lp/MHWilds_resale/img/og.png",
+          "end_date": "2027-01-22"
+        },
+        {
+          "id": "capkuji_memoryofkenji_s",
+          "title": "逆転裁判 メモリーオブ検事 くじ【再販】",
+          "brand": "カプくじ",
+          "url": "https://capcom-capkujionline.com/lp/memoryofkenji_s/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": null,
+          "price": null,
+          "official_url": "https://capcom-capkujionline.com/lp/memoryofkenji_s/",
+          "image_url": "https://capcom-capkujionline.com/lp/memoryofkenji_s/img/og.png",
+          "end_date": "2027-01-15"
+        },
+        {
+          "id": "capkuji_pometone",
+          "title": "ポメトーン くじ",
+          "brand": "カプくじ",
+          "url": "https://capcom-capkujionline.com/lp/pometone/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": null,
+          "price": null,
+          "official_url": "https://capcom-capkujionline.com/lp/pometone/",
+          "image_url": "https://capcom-capkujionline.com/lp/pometone/img/og.png",
+          "end_date": "2027-01-08"
+        },
+        {
+          "id": "capkuji_volleyball7",
+          "title": "2026バレーボール男子日本代表くじ",
+          "brand": "カプくじ",
+          "url": "https://capcom-capkujionline.com/lp/volleyball7/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": null,
+          "price": null,
+          "official_url": "https://capcom-capkujionline.com/lp/volleyball7/",
+          "image_url": "https://capcom-capkujionline.com/lp/volleyball7/img/og.png",
+          "end_date": "2027-01-08"
         },
         {
           "id": "magic_revo",
