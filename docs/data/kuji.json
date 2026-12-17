@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:37:56.577087+09:00",
+  "generated_at": "2026-12-17T12:56:52.754658+09:00",
   "months": [
     {
       "key": "2011-02",
@@ -6713,30 +6713,6 @@
           "image_url": "https://kujibikido.com/lp/arcana_15th/img/og.png"
         },
         {
-          "id": "railgun_t_mikoto7",
-          "title": "「とある科学の超電磁砲T」御坂美琴アクリルくじ",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/railgun_t_mikoto7/",
-          "month_key": "2027-01",
-          "ip_tags": [],
-          "date": "2027-01-05",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/railgun_t_mikoto7/",
-          "image_url": "https://kujibikido.com/lp/railgun_t_mikoto7/img/og.png"
-        },
-        {
-          "id": "sugushinu-2026",
-          "title": "TVアニメ『吸血鬼すぐ死ぬ2』フィギュアスケートくじ",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/sugushinu-2026/",
-          "month_key": "2027-01",
-          "ip_tags": [],
-          "date": "2027-01-05",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/sugushinu-2026/",
-          "image_url": "https://kujibikido.com/lp/sugushinu-2026/img/og.png"
-        },
-        {
           "id": "utena",
           "title": "TVアニメ『少女革命ウテナ』オンラインくじみに！",
           "brand": "くじ引き堂",
@@ -6795,6 +6771,30 @@
           "price": null,
           "official_url": "https://kujibikido.com/lp/date-a-livef_lastdate/",
           "image_url": "https://kujibikido.com/lp/date-a-livef_lastdate/img/og.png"
+        },
+        {
+          "id": "delicious-in-dungeon_2",
+          "title": "「ダンジョン飯」オンラインくじ レッドドラゴンパーカーver.",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/delicious-in-dungeon_2/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": "2027-01-07",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/delicious-in-dungeon_2/",
+          "image_url": "https://kujibikido.com/lp/delicious-in-dungeon_2/img/og.png"
+        },
+        {
+          "id": "fireforce2",
+          "title": "TVアニメ『炎炎ノ消防隊 参ノ章』オンラインくじ 第2弾",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/fireforce2/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": "2027-01-07",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/fireforce2/",
+          "image_url": "https://kujibikido.com/lp/fireforce2/img/og.png"
         },
         {
           "id": "haremking_5",
