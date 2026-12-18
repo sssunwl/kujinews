@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:56:52.754658+09:00",
+  "generated_at": "2026-12-18T12:16:07.725639+09:00",
   "months": [
     {
       "key": "2011-02",
@@ -6680,19 +6680,6 @@
           "official_url": "https://www.h-kuji.com/goods/haikyu2026/",
           "image_url": "https://www.h-kuji.com/wp-content/uploads/2026/12/HQ2026_Bnr_N-01.jpg",
           "end_date": null
-        },
-        {
-          "id": "tankchair-anime",
-          "title": "BS11×KOTOBUKIYA コトブキヤくじ TVアニメ『TANK CHAIR-戦車椅子-』",
-          "brand": "コトブキヤくじ",
-          "url": "https://kuji.kotobukiya.co.jp/lp/tankchair-anime/",
-          "month_key": "2026-12",
-          "ip_tags": [],
-          "date": null,
-          "price": null,
-          "official_url": "https://kuji.kotobukiya.co.jp/lp/tankchair-anime/",
-          "image_url": null,
-          "end_date": "2026-12-18"
         }
       ]
     },
@@ -6845,6 +6832,18 @@
           "image_url": "https://kujibikido.com/lp/mahoukakumei_4/img/og.png"
         },
         {
+          "id": "minato_2",
+          "title": "みなと商事コインランドリー オンラインくじvol.2",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/minato_2/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": "2027-01-07",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/minato_2/",
+          "image_url": "https://kujibikido.com/lp/minato_2/img/og.png"
+        },
+        {
           "id": "oofuri_bt",
           "title": "TVアニメ「おおきく振りかぶって」阿部隆也Birthdayオンラインくじ",
           "brand": "くじ引き堂",
@@ -6903,18 +6902,6 @@
           "price": null,
           "official_url": "https://kujibikido.com/lp/unnamedmemory_1/",
           "image_url": "https://kujibikido.com/lp/unnamedmemory_1/img/og.png"
-        },
-        {
-          "id": "wb-anime_2",
-          "title": "TVアニメ『WIND BREAKER』オンラインくじ みに! Vol.2",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/wb-anime_2/",
-          "month_key": "2027-01",
-          "ip_tags": [],
-          "date": "2027-01-07",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/wb-anime_2/",
-          "image_url": "https://kujibikido.com/lp/wb-anime_2/img/og.png"
         },
         {
           "id": "narumiya",
@@ -6980,6 +6967,19 @@
           "end_date": "2027-01-22"
         },
         {
+          "id": "capkuji_megamanlegends",
+          "title": "ロックマンDASH くじ",
+          "brand": "カプくじ",
+          "url": "https://capcom-capkujionline.com/lp/megamanlegends/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": null,
+          "price": null,
+          "official_url": "https://capcom-capkujionline.com/lp/megamanlegends/",
+          "image_url": "https://capcom-capkujionline.com/lp/megamanlegends/img/og.png",
+          "end_date": "2027-01-29"
+        },
+        {
           "id": "capkuji_memoryofkenji_s",
           "title": "逆転裁判 メモリーオブ検事 くじ【再販】",
           "brand": "カプくじ",
@@ -7030,6 +7030,19 @@
           "official_url": "https://kuji.kotobukiya.co.jp/lp/magic_revo/",
           "image_url": null,
           "end_date": "2027-01-11"
+        },
+        {
+          "id": "tankchair-anime",
+          "title": "BS11×KOTOBUKIYA コトブキヤくじ TVアニメ『TANK CHAIR-戦車椅子-』",
+          "brand": "コトブキヤくじ",
+          "url": "https://kuji.kotobukiya.co.jp/lp/tankchair-anime/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": null,
+          "price": null,
+          "official_url": "https://kuji.kotobukiya.co.jp/lp/tankchair-anime/",
+          "image_url": null,
+          "end_date": "2027-01-17"
         }
       ]
     },
