@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:16:07.725639+09:00",
+  "generated_at": "2026-12-19T12:09:32.876550+09:00",
   "months": [
     {
       "key": "2011-02",
@@ -6856,18 +6856,6 @@
           "image_url": "https://kujibikido.com/lp/oofuri_bt/img/og.png"
         },
         {
-          "id": "sasapi_5th",
-          "title": "『佐々木とピーちゃん』小説刊行5周年記念オンラインくじ",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/sasapi_5th/",
-          "month_key": "2027-01",
-          "ip_tags": [],
-          "date": "2027-01-07",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/sasapi_5th/",
-          "image_url": "https://kujibikido.com/lp/sasapi_5th/img/og.png"
-        },
-        {
           "id": "shounen-onmyouji_2",
           "title": "【再販】少年陰陽師オンラインくじ",
           "brand": "くじ引き堂",
@@ -6902,6 +6890,20 @@
           "price": null,
           "official_url": "https://kujibikido.com/lp/unnamedmemory_1/",
           "image_url": "https://kujibikido.com/lp/unnamedmemory_1/img/og.png"
+        },
+        {
+          "id": "reborn_gekitou",
+          "title": "TVアニメ『家庭教師ヒットマンREBORN!』激闘くじ",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/reborn_gekitou/",
+          "month_key": "2027-01",
+          "ip_tags": [
+            "REBORN!"
+          ],
+          "date": "2027-01-08",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/reborn_gekitou/",
+          "image_url": "https://kujibikido.com/lp/reborn_gekitou/img/og.png"
         },
         {
           "id": "narumiya",
