@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:09:42.613747+09:00",
+  "generated_at": "2026-12-20T11:53:46.587492+09:00",
   "pokemon": [
     {
       "id": "pkm_https_www_pokemon_card_com_ex_m7_2b7b0b",
@@ -722,6 +722,20 @@
       "stores": ""
     },
     {
+      "id": "dbfw_01_580",
+      "game": "dbfw",
+      "category": "",
+      "title": "3rd ANNIVERSARY SET",
+      "date": "2027-01-08",
+      "date_raw": "2027.01.08 受注開始",
+      "month_key": "2027-01",
+      "price": "￥12,100(税込)",
+      "image_url": "images/tcg/dbfw_01_580.png",
+      "url": "https://www.dbs-cardgame.com/fw/jp/products/01_580.html",
+      "buy_url": "",
+      "stores": ""
+    },
+    {
       "id": "dbfw_01_544",
       "game": "dbfw",
       "category": "",
@@ -732,6 +746,48 @@
       "price": "￥330(税込)",
       "image_url": "images/tcg/dbfw_01_544.png",
       "url": "https://www.dbs-cardgame.com/fw/jp/products/01_544.html",
+      "buy_url": "",
+      "stores": ""
+    },
+    {
+      "id": "dbfw_01_568",
+      "game": "dbfw",
+      "category": "",
+      "title": "【公認店限定】正しい心を持ったサイヤ人セット",
+      "date": "2027-02-12",
+      "date_raw": "2027.02.12",
+      "month_key": "2027-02",
+      "price": "￥2,200(税込)",
+      "image_url": "images/tcg/dbfw_01_568.png",
+      "url": "https://www.dbs-cardgame.com/fw/jp/products/01_568.html",
+      "buy_url": "",
+      "stores": ""
+    },
+    {
+      "id": "dbfw_01_577",
+      "game": "dbfw",
+      "category": "",
+      "title": "ブースターパック SUPER AWAKENING [FB13]",
+      "date": "2027-03-13",
+      "date_raw": "2027.03.13",
+      "month_key": "2027-03",
+      "price": "￥240(税込)",
+      "image_url": "images/tcg/dbfw_01_577.webp",
+      "url": "https://www.dbs-cardgame.com/fw/jp/products/01_577.html",
+      "buy_url": "",
+      "stores": ""
+    },
+    {
+      "id": "dbfw_01_576",
+      "game": "dbfw",
+      "category": "",
+      "title": "スタートデッキEX 超覚醒の閃光[FS15]",
+      "date": "2027-03-13",
+      "date_raw": "2027.03.13",
+      "month_key": "2027-03",
+      "price": "￥2,640(税込)",
+      "image_url": "images/tcg/dbfw_01_576.webp",
+      "url": "https://www.dbs-cardgame.com/fw/jp/products/01_576.html",
       "buy_url": "",
       "stores": ""
     }
