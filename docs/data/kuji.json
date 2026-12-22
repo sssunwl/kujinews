@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:11:18.324234+09:00",
+  "generated_at": "2026-12-22T13:54:40.203597+09:00",
   "months": [
     {
       "key": "2011-02",
@@ -6820,18 +6820,6 @@
           "image_url": "https://kujibikido.com/lp/horizon_kawakami30th/img/og.png"
         },
         {
-          "id": "mahoukakumei_4",
-          "title": "『転生王女と天才令嬢の魔法革命』完結記念オンラインくじ",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/mahoukakumei_4/",
-          "month_key": "2027-01",
-          "ip_tags": [],
-          "date": "2027-01-07",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/mahoukakumei_4/",
-          "image_url": "https://kujibikido.com/lp/mahoukakumei_4/img/og.png"
-        },
-        {
           "id": "minato_2",
           "title": "みなと商事コインランドリー オンラインくじvol.2",
           "brand": "くじ引き堂",
@@ -6943,6 +6931,18 @@
           "image_url": "https://kujibikido.com/lp/future-diary/img/og.png"
         },
         {
+          "id": "zero-tsukaima_20th_3",
+          "title": "TVアニメ「ゼロの使い魔」20th Anniversary オンラインくじ第三弾",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/zero-tsukaima_20th_3/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": "2027-01-19",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/zero-tsukaima_20th_3/",
+          "image_url": "https://kujibikido.com/lp/zero-tsukaima_20th_3/img/og.png"
+        },
+        {
           "id": "tomandjerry6",
           "title": "Happyくじ『TOM and JERRY FUNNY ART!』6",
           "brand": "Happyくじ",
@@ -6954,71 +6954,6 @@
           "official_url": "https://www.h-kuji.com/goods/tomandjerry6/",
           "image_url": "https://www.h-kuji.com/wp-content/uploads/2026/12/TJ6_Bnr_N2.jpg",
           "end_date": null
-        },
-        {
-          "id": "capkuji_MHWilds_resale",
-          "title": "モンスターハンターワイルズ くじ 【再販】",
-          "brand": "カプくじ",
-          "url": "https://capcom-capkujionline.com/lp/MHWilds_resale/",
-          "month_key": "2027-01",
-          "ip_tags": [],
-          "date": null,
-          "price": null,
-          "official_url": "https://capcom-capkujionline.com/lp/MHWilds_resale/",
-          "image_url": "https://capcom-capkujionline.com/lp/MHWilds_resale/img/og.png",
-          "end_date": "2027-01-22"
-        },
-        {
-          "id": "capkuji_megamanlegends",
-          "title": "ロックマンDASH くじ",
-          "brand": "カプくじ",
-          "url": "https://capcom-capkujionline.com/lp/megamanlegends/",
-          "month_key": "2027-01",
-          "ip_tags": [],
-          "date": null,
-          "price": null,
-          "official_url": "https://capcom-capkujionline.com/lp/megamanlegends/",
-          "image_url": "https://capcom-capkujionline.com/lp/megamanlegends/img/og.png",
-          "end_date": "2027-01-29"
-        },
-        {
-          "id": "capkuji_memoryofkenji_s",
-          "title": "逆転裁判 メモリーオブ検事 くじ【再販】",
-          "brand": "カプくじ",
-          "url": "https://capcom-capkujionline.com/lp/memoryofkenji_s/",
-          "month_key": "2027-01",
-          "ip_tags": [],
-          "date": null,
-          "price": null,
-          "official_url": "https://capcom-capkujionline.com/lp/memoryofkenji_s/",
-          "image_url": "https://capcom-capkujionline.com/lp/memoryofkenji_s/img/og.png",
-          "end_date": "2027-01-15"
-        },
-        {
-          "id": "capkuji_pometone",
-          "title": "ポメトーン くじ",
-          "brand": "カプくじ",
-          "url": "https://capcom-capkujionline.com/lp/pometone/",
-          "month_key": "2027-01",
-          "ip_tags": [],
-          "date": null,
-          "price": null,
-          "official_url": "https://capcom-capkujionline.com/lp/pometone/",
-          "image_url": "https://capcom-capkujionline.com/lp/pometone/img/og.png",
-          "end_date": "2027-01-08"
-        },
-        {
-          "id": "capkuji_volleyball7",
-          "title": "2026バレーボール男子日本代表くじ",
-          "brand": "カプくじ",
-          "url": "https://capcom-capkujionline.com/lp/volleyball7/",
-          "month_key": "2027-01",
-          "ip_tags": [],
-          "date": null,
-          "price": null,
-          "official_url": "https://capcom-capkujionline.com/lp/volleyball7/",
-          "image_url": "https://capcom-capkujionline.com/lp/volleyball7/img/og.png",
-          "end_date": "2027-01-08"
         },
         {
           "id": "magic_revo",
