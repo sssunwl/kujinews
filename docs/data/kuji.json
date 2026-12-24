@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:03:44.603768+09:00",
+  "generated_at": "2026-12-24T13:10:40.512398+09:00",
   "months": [
     {
       "key": "2011-02",
@@ -6688,30 +6688,6 @@
       "label": "2027年1月",
       "items": [
         {
-          "id": "arcana_15th",
-          "title": "『アルカナ・ファミリア』15周年記念オンラインくじ",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/arcana_15th/",
-          "month_key": "2027-01",
-          "ip_tags": [],
-          "date": "2027-01-05",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/arcana_15th/",
-          "image_url": "https://kujibikido.com/lp/arcana_15th/img/og.png"
-        },
-        {
-          "id": "utena",
-          "title": "TVアニメ『少女革命ウテナ』オンラインくじみに！",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/utena/",
-          "month_key": "2027-01",
-          "ip_tags": [],
-          "date": "2027-01-05",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/utena/",
-          "image_url": "https://kujibikido.com/lp/utena/img/og.png"
-        },
-        {
           "id": "oonotaro",
           "title": "おおのたろう 成長の思い出 オンラインくじ",
           "brand": "くじ引き堂",
@@ -6734,18 +6710,6 @@
           "price": null,
           "official_url": "https://kujibikido.com/lp/adashima_3/",
           "image_url": "https://kujibikido.com/lp/adashima_3/img/og.png"
-        },
-        {
-          "id": "date-a-livef_lastdate",
-          "title": "アニメ「デート・ア・ライブ F Last Date」オンラインくじ～アイドルモード～",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/date-a-livef_lastdate/",
-          "month_key": "2027-01",
-          "ip_tags": [],
-          "date": "2027-01-07",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/date-a-livef_lastdate/",
-          "image_url": "https://kujibikido.com/lp/date-a-livef_lastdate/img/og.png"
         },
         {
           "id": "delicious-in-dungeon_2",
@@ -6832,18 +6796,6 @@
           "image_url": "https://kujibikido.com/lp/shounen-onmyouji_2/img/og.png"
         },
         {
-          "id": "steinsgate2",
-          "title": "TVアニメ「シュタインズ・ゲート」15周年記念オンラインくじ",
-          "brand": "くじ引き堂",
-          "url": "https://kujibikido.com/lp/steinsgate2/",
-          "month_key": "2027-01",
-          "ip_tags": [],
-          "date": "2027-01-07",
-          "price": null,
-          "official_url": "https://kujibikido.com/lp/steinsgate2/",
-          "image_url": "https://kujibikido.com/lp/steinsgate2/img/og.png"
-        },
-        {
           "id": "unnamedmemory_1",
           "title": "電撃の新文芸『Unnamed Memory』原作完結記念オンラインくじ",
           "brand": "くじ引き堂",
@@ -6907,6 +6859,30 @@
           "image_url": "https://kujibikido.com/lp/future-diary/img/og.png"
         },
         {
+          "id": "kusuriyanohitorigoto_mini2",
+          "title": "アニメ『薬屋のひとりごと』オンラインくじ みに！vol.2",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/kusuriyanohitorigoto_mini2/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": "2027-01-14",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/kusuriyanohitorigoto_mini2/",
+          "image_url": "https://kujibikido.com/lp/kusuriyanohitorigoto_mini2/img/og.png"
+        },
+        {
+          "id": "mahoako-anime_8",
+          "title": "「魔法少女にあこがれて」ロコムジカ＆ルベルブルーメ クリスマスくじ",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/mahoako-anime_8/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": "2027-01-14",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/mahoako-anime_8/",
+          "image_url": "https://kujibikido.com/lp/mahoako-anime_8/img/og.png"
+        },
+        {
           "id": "neverland",
           "title": "「約束のネバーランド」オンラインくじ",
           "brand": "くじ引き堂",
@@ -6929,6 +6905,30 @@
           "price": null,
           "official_url": "https://kujibikido.com/lp/zero-tsukaima_20th_3/",
           "image_url": "https://kujibikido.com/lp/zero-tsukaima_20th_3/img/og.png"
+        },
+        {
+          "id": "gnosia-anime_2",
+          "title": "TVアニメ『グノーシア』オンラインくじ DAY2",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/gnosia-anime_2/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": "2027-01-21",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/gnosia-anime_2/",
+          "image_url": "https://kujibikido.com/lp/gnosia-anime_2/img/og.png"
+        },
+        {
+          "id": "nakahara-miyata",
+          "title": "中原くんと宮田部長 完結記念オンラインくじ",
+          "brand": "くじ引き堂",
+          "url": "https://kujibikido.com/lp/nakahara-miyata/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": "2027-01-21",
+          "price": null,
+          "official_url": "https://kujibikido.com/lp/nakahara-miyata/",
+          "image_url": "https://kujibikido.com/lp/nakahara-miyata/img/og.png"
         },
         {
           "id": "sora2nd",
