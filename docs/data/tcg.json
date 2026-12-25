@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:10:46.844323+09:00",
+  "generated_at": "2026-12-25T12:54:45.299392+09:00",
   "pokemon": [
     {
       "id": "pkm_https_www_pokemon_card_com_ex_m7_2b7b0b",
@@ -312,30 +312,30 @@
       "stores": ""
     },
     {
-      "id": "op_op18",
+      "id": "op_cardcollection-baseshop02",
       "game": "onepiece",
-      "category": "ブースターパック",
-      "title": "ブースターパック 神の支配【OP-18】",
-      "date": "2026-11-21",
-      "date_raw": "2026.11.21(土)",
-      "month_key": "2026-11",
-      "price": "240円(税込)",
-      "image_url": "images/tcg/op_op18.webp",
-      "url": "https://www.onepiece-cardgame.com/products/op18.html",
+      "category": "その他",
+      "title": "ONE PIECEカードゲーム BASE SHOPリミテッドカードコレクション vol.2",
+      "date": "2026-12-11",
+      "date_raw": "2026.12.11(金)",
+      "month_key": "2026-12",
+      "price": "1,650円(税込)",
+      "image_url": "images/tcg/op_cardcollection-baseshop02.webp",
+      "url": "https://www.onepiece-cardgame.com/products/cardcollection-baseshop02.html",
       "buy_url": "",
       "stores": ""
     },
     {
-      "id": "op_op18-4pack",
+      "id": "op_sleeve048",
       "game": "onepiece",
-      "category": "ブースターパック",
-      "title": "ブースターパック 神の支配 4 pack set【OP-18】",
-      "date": "2026-11-21",
-      "date_raw": "2026.11.21(土)",
-      "month_key": "2026-11",
-      "price": "960円(税込)",
-      "image_url": "images/tcg/op_op18-4pack.webp",
-      "url": "https://www.onepiece-cardgame.com/products/op18-4pack.html",
+      "category": "その他",
+      "title": "ONE PIECEカードゲーム BASE SHOPリミテッドカードスリーブ-Brand Assort vol.02-",
+      "date": "2026-12-11",
+      "date_raw": "2026.12.11(金)",
+      "month_key": "2026-12",
+      "price": "990円(税込)",
+      "image_url": "images/tcg/op_sleeve048.webp",
+      "url": "https://www.onepiece-cardgame.com/products/sleeve048.html",
       "buy_url": "",
       "stores": ""
     }
