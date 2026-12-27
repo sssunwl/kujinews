@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:53:04.767549+09:00",
+  "generated_at": "2026-12-27T12:30:34.626054+09:00",
   "pokemon": [
     {
       "id": "pkm_https_www_pokemon_card_com_ex_m7_2b7b0b",
@@ -674,20 +674,6 @@
       "price": "990円",
       "image_url": "images/tcg/ygo_cg2124.png",
       "url": "https://www.yugioh-card.com/japan/products/#cg2124",
-      "buy_url": "",
-      "stores": ""
-    },
-    {
-      "id": "ygo_cg2088",
-      "game": "yugioh",
-      "category": "デュエリストアイテム",
-      "title": "デラックスデュエルセット 閃刀姫",
-      "date": null,
-      "date_raw": "2026年8月下旬",
-      "month_key": "2026-08",
-      "price": "14,300円",
-      "image_url": "images/tcg/ygo_cg2088.png",
-      "url": "https://www.yugioh-card.com/japan/products/#cg2088",
       "buy_url": "",
       "stores": ""
     }
