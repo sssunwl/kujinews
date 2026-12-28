@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:30:34.626054+09:00",
+  "generated_at": "2026-12-28T12:56:56.036296+09:00",
   "pokemon": [
     {
       "id": "pkm_https_www_pokemon_card_com_ex_m7_2b7b0b",
@@ -632,48 +632,6 @@
       "price": "1パック 198円",
       "image_url": "images/tcg/ygo_cg2138.png",
       "url": "https://www.yugioh-card.com/japan/products/dbgv/",
-      "buy_url": "",
-      "stores": ""
-    },
-    {
-      "id": "ygo_cg2137",
-      "game": "yugioh",
-      "category": "スペシャルパック",
-      "title": "LIMITED PACK WORLD CHAMPIONSHIP 2026",
-      "date": "2026-08-29",
-      "date_raw": "2026年8月29日(土)",
-      "month_key": "2026-08",
-      "price": "1パック 396円",
-      "image_url": "images/tcg/ygo_cg2137.png",
-      "url": "https://www.yugioh-card.com/japan/products/26lp/",
-      "buy_url": "",
-      "stores": ""
-    },
-    {
-      "id": "ygo_cg2127",
-      "game": "yugioh",
-      "category": "デュエリストアイテム",
-      "title": "デュエリストカードケース WCS2026",
-      "date": "2026-08-29",
-      "date_raw": "2026年8月29日(土)",
-      "month_key": "2026-08",
-      "price": "1,320円",
-      "image_url": "images/tcg/ygo_cg2127.png",
-      "url": "https://www.yugioh-card.com/japan/products/#cg2127",
-      "buy_url": "",
-      "stores": ""
-    },
-    {
-      "id": "ygo_cg2124",
-      "game": "yugioh",
-      "category": "デュエリストアイテム",
-      "title": "デュエリストカードプロテクター WCS2026 ブルー",
-      "date": "2026-08-29",
-      "date_raw": "2026年8月29日(土)",
-      "month_key": "2026-08",
-      "price": "990円",
-      "image_url": "images/tcg/ygo_cg2124.png",
-      "url": "https://www.yugioh-card.com/japan/products/#cg2124",
       "buy_url": "",
       "stores": ""
     }
