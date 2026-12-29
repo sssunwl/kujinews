@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:56:48.459053+09:00",
+  "generated_at": "2026-12-29T14:19:45.893928+09:00",
   "months": [
     {
       "key": "2011-02",
@@ -6467,19 +6467,6 @@
           "official_url": "https://kuji.goodsmile.com/products/miku-2026-aquarium/",
           "image_url": null,
           "end_date": null
-        },
-        {
-          "id": "hanaorisan-anime",
-          "title": "コトブキヤくじ TVアニメ『花織さんは転生しても喧嘩がしたい』",
-          "brand": "コトブキヤくじ",
-          "url": "https://kuji.kotobukiya.co.jp/lp/hanaorisan-anime/",
-          "month_key": "2026-09",
-          "ip_tags": [],
-          "date": null,
-          "price": null,
-          "official_url": "https://kuji.kotobukiya.co.jp/lp/hanaorisan-anime/",
-          "image_url": null,
-          "end_date": "2026-09-27"
         }
       ]
     },
@@ -6512,45 +6499,6 @@
           "official_url": "https://www.h-kuji.com/goods/101dalmatians/",
           "image_url": "https://www.h-kuji.com/wp-content/uploads/2026/09/101_Bnr_N2-01.jpg",
           "end_date": null
-        },
-        {
-          "id": "arcanadea2",
-          "title": "コトブキヤくじ アルカナディア 2nd",
-          "brand": "コトブキヤくじ",
-          "url": "https://kuji.kotobukiya.co.jp/lp/arcanadea2/",
-          "month_key": "2026-10",
-          "ip_tags": [],
-          "date": null,
-          "price": null,
-          "official_url": "https://kuji.kotobukiya.co.jp/lp/arcanadea2/",
-          "image_url": null,
-          "end_date": "2026-10-12"
-        },
-        {
-          "id": "otomekaiju",
-          "title": "BS11×KOTOBUKIYA コトブキヤくじ TVアニメ「乙女怪獣キャラメリゼ」",
-          "brand": "コトブキヤくじ",
-          "url": "https://kuji.kotobukiya.co.jp/lp/otomekaiju/",
-          "month_key": "2026-10",
-          "ip_tags": [],
-          "date": null,
-          "price": null,
-          "official_url": "https://kuji.kotobukiya.co.jp/lp/otomekaiju/",
-          "image_url": null,
-          "end_date": "2026-10-12"
-        },
-        {
-          "id": "the-idolmaster-million-live04",
-          "title": "コトブキヤくじ アイドルマスター ミリオンライブ！ stage04",
-          "brand": "コトブキヤくじ",
-          "url": "https://kuji.kotobukiya.co.jp/lp/the-idolmaster-million-live04/",
-          "month_key": "2026-10",
-          "ip_tags": [],
-          "date": null,
-          "price": null,
-          "official_url": "https://kuji.kotobukiya.co.jp/lp/the-idolmaster-million-live04/",
-          "image_url": null,
-          "end_date": "2026-10-18"
         }
       ]
     },
@@ -6596,32 +6544,6 @@
           "official_url": "https://www.h-kuji.com/goods/zootopia-nick/",
           "image_url": "https://www.h-kuji.com/wp-content/uploads/2026/10/9274c8ccd4a07dea8be31ed08750fce9.jpg",
           "end_date": null
-        },
-        {
-          "id": "kuruiduki",
-          "title": "コトブキヤくじ 狂い月",
-          "brand": "コトブキヤくじ",
-          "url": "https://kuji.kotobukiya.co.jp/lp/kuruiduki/",
-          "month_key": "2026-11",
-          "ip_tags": [],
-          "date": null,
-          "price": null,
-          "official_url": "https://kuji.kotobukiya.co.jp/lp/kuruiduki/",
-          "image_url": null,
-          "end_date": "2026-11-29"
-        },
-        {
-          "id": "magic-kyun",
-          "title": "コトブキヤくじ TVアニメ『マジきゅんっ！ルネッサンス』～10th Anniversary～",
-          "brand": "コトブキヤくじ",
-          "url": "https://kuji.kotobukiya.co.jp/lp/magic-kyun/",
-          "month_key": "2026-11",
-          "ip_tags": [],
-          "date": null,
-          "price": null,
-          "official_url": "https://kuji.kotobukiya.co.jp/lp/magic-kyun/",
-          "image_url": null,
-          "end_date": "2026-11-08"
         }
       ]
     },
@@ -6956,30 +6878,69 @@
           "end_date": null
         },
         {
-          "id": "magic_revo",
-          "title": "コトブキヤくじ TVアニメ「貸した魔力は【リボ払い】で強制徴収」",
-          "brand": "コトブキヤくじ",
-          "url": "https://kuji.kotobukiya.co.jp/lp/magic_revo/",
+          "id": "capkuji_MHWilds_resale",
+          "title": "モンスターハンターワイルズ くじ 【再販】",
+          "brand": "カプくじ",
+          "url": "https://capcom-capkujionline.com/lp/MHWilds_resale/",
           "month_key": "2027-01",
           "ip_tags": [],
           "date": null,
           "price": null,
-          "official_url": "https://kuji.kotobukiya.co.jp/lp/magic_revo/",
-          "image_url": null,
-          "end_date": "2027-01-11"
+          "official_url": "https://capcom-capkujionline.com/lp/MHWilds_resale/",
+          "image_url": "https://capcom-capkujionline.com/lp/MHWilds_resale/img/og.png",
+          "end_date": "2027-01-22"
         },
         {
-          "id": "tankchair-anime",
-          "title": "BS11×KOTOBUKIYA コトブキヤくじ TVアニメ『TANK CHAIR-戦車椅子-』",
-          "brand": "コトブキヤくじ",
-          "url": "https://kuji.kotobukiya.co.jp/lp/tankchair-anime/",
+          "id": "capkuji_megamanlegends",
+          "title": "ロックマンDASH くじ",
+          "brand": "カプくじ",
+          "url": "https://capcom-capkujionline.com/lp/megamanlegends/",
           "month_key": "2027-01",
           "ip_tags": [],
           "date": null,
           "price": null,
-          "official_url": "https://kuji.kotobukiya.co.jp/lp/tankchair-anime/",
-          "image_url": null,
-          "end_date": "2027-01-17"
+          "official_url": "https://capcom-capkujionline.com/lp/megamanlegends/",
+          "image_url": "https://capcom-capkujionline.com/lp/megamanlegends/img/og.png",
+          "end_date": "2027-01-29"
+        },
+        {
+          "id": "capkuji_memoryofkenji_s",
+          "title": "逆転裁判 メモリーオブ検事 くじ【再販】",
+          "brand": "カプくじ",
+          "url": "https://capcom-capkujionline.com/lp/memoryofkenji_s/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": null,
+          "price": null,
+          "official_url": "https://capcom-capkujionline.com/lp/memoryofkenji_s/",
+          "image_url": "https://capcom-capkujionline.com/lp/memoryofkenji_s/img/og.png",
+          "end_date": "2027-01-15"
+        },
+        {
+          "id": "capkuji_pometone",
+          "title": "ポメトーン くじ",
+          "brand": "カプくじ",
+          "url": "https://capcom-capkujionline.com/lp/pometone/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": null,
+          "price": null,
+          "official_url": "https://capcom-capkujionline.com/lp/pometone/",
+          "image_url": "https://capcom-capkujionline.com/lp/pometone/img/og.png",
+          "end_date": "2027-01-08"
+        },
+        {
+          "id": "capkuji_volleyball7",
+          "title": "2026バレーボール男子日本代表くじ",
+          "brand": "カプくじ",
+          "url": "https://capcom-capkujionline.com/lp/volleyball7/",
+          "month_key": "2027-01",
+          "ip_tags": [],
+          "date": null,
+          "price": null,
+          "official_url": "https://capcom-capkujionline.com/lp/volleyball7/",
+          "image_url": "https://capcom-capkujionline.com/lp/volleyball7/img/og.png",
+          "end_date": "2027-01-08"
         }
       ]
     },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:56:56.036296+09:00",
+  "generated_at": "2026-12-29T14:19:53.826667+09:00",
   "pokemon": [
     {
       "id": "pkm_https_www_pokemon_card_com_ex_m7_2b7b0b",
@@ -341,6 +341,20 @@
     }
   ],
   "yugioh": [
+    {
+      "id": "ygo_cg2214",
+      "game": "yugioh",
+      "category": "デュエリストアイテム",
+      "title": "デュエリストカードプロテクター 共通面 リバースブラック（ホログラムVer.）",
+      "date": "2027-04-24",
+      "date_raw": "2027年4月24日(土)",
+      "month_key": "2027-04",
+      "price": "660円",
+      "image_url": "",
+      "url": "https://www.yugioh-card.com/japan/products/#cg2214",
+      "buy_url": "",
+      "stores": ""
+    },
     {
       "id": "ygo_cg2215",
       "game": "yugioh",
