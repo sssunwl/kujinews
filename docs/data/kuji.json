@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:12:55.681460+09:00",
+  "generated_at": "2026-12-31T13:23:44.714641+09:00",
   "months": [
     {
       "key": "2011-02",
@@ -6954,71 +6954,6 @@
           "official_url": "https://www.h-kuji.com/goods/tomandjerry6/",
           "image_url": "https://www.h-kuji.com/wp-content/uploads/2026/12/TJ6_Bnr_N2.jpg",
           "end_date": null
-        },
-        {
-          "id": "capkuji_MHWilds_resale",
-          "title": "モンスターハンターワイルズ くじ 【再販】",
-          "brand": "カプくじ",
-          "url": "https://capcom-capkujionline.com/lp/MHWilds_resale/",
-          "month_key": "2027-01",
-          "ip_tags": [],
-          "date": null,
-          "price": null,
-          "official_url": "https://capcom-capkujionline.com/lp/MHWilds_resale/",
-          "image_url": "https://capcom-capkujionline.com/lp/MHWilds_resale/img/og.png",
-          "end_date": "2027-01-22"
-        },
-        {
-          "id": "capkuji_megamanlegends",
-          "title": "ロックマンDASH くじ",
-          "brand": "カプくじ",
-          "url": "https://capcom-capkujionline.com/lp/megamanlegends/",
-          "month_key": "2027-01",
-          "ip_tags": [],
-          "date": null,
-          "price": null,
-          "official_url": "https://capcom-capkujionline.com/lp/megamanlegends/",
-          "image_url": "https://capcom-capkujionline.com/lp/megamanlegends/img/og.png",
-          "end_date": "2027-01-29"
-        },
-        {
-          "id": "capkuji_memoryofkenji_s",
-          "title": "逆転裁判 メモリーオブ検事 くじ【再販】",
-          "brand": "カプくじ",
-          "url": "https://capcom-capkujionline.com/lp/memoryofkenji_s/",
-          "month_key": "2027-01",
-          "ip_tags": [],
-          "date": null,
-          "price": null,
-          "official_url": "https://capcom-capkujionline.com/lp/memoryofkenji_s/",
-          "image_url": "https://capcom-capkujionline.com/lp/memoryofkenji_s/img/og.png",
-          "end_date": "2027-01-15"
-        },
-        {
-          "id": "capkuji_pometone",
-          "title": "ポメトーン くじ",
-          "brand": "カプくじ",
-          "url": "https://capcom-capkujionline.com/lp/pometone/",
-          "month_key": "2027-01",
-          "ip_tags": [],
-          "date": null,
-          "price": null,
-          "official_url": "https://capcom-capkujionline.com/lp/pometone/",
-          "image_url": "https://capcom-capkujionline.com/lp/pometone/img/og.png",
-          "end_date": "2027-01-08"
-        },
-        {
-          "id": "capkuji_volleyball7",
-          "title": "2026バレーボール男子日本代表くじ",
-          "brand": "カプくじ",
-          "url": "https://capcom-capkujionline.com/lp/volleyball7/",
-          "month_key": "2027-01",
-          "ip_tags": [],
-          "date": null,
-          "price": null,
-          "official_url": "https://capcom-capkujionline.com/lp/volleyball7/",
-          "image_url": "https://capcom-capkujionline.com/lp/volleyball7/img/og.png",
-          "end_date": "2027-01-08"
         },
         {
           "id": "magic_revo",
